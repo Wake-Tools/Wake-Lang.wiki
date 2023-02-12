@@ -7,11 +7,21 @@ They are always inside bracket `{` `}`
 
 Variables are **nodes**, using **JSON specification**
 
-Some build-in vars are accessible under `wk` node like `{wk.platform}`
+Some build-in vars are accessible under `wk` node, like `{wk.platform}`
 
 
-###### Example: 
+###### Example reading var: 
 `-c src/& -o obj/{wk.platform}/~`
+
+> (by creating specific folders, this prevents object collision)
+
+```mermaid
+graph TD
+    A(obj/)
+    A -->|LibRT| B(Windows/)
+    A -->|WebRT| D(Web_Emsc/)
+    A -->|DroidRT| E(Android/)
+```
 
 ***
 
