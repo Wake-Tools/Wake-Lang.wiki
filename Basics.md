@@ -18,7 +18,7 @@
 
 Then we can do something like **"buildObj `|` buildObj `>` Link"**
 
-Example:
+Example (C++ compilation):
 
  **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
 
