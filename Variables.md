@@ -3,9 +3,9 @@
 
 You can define and use variables inside commands or modules
 
-They are always inside bracket '{' '}'
+They are always inside bracket `{` `}`
 
-Variables are nodes, using **JSON specification**
+Variables are **nodes**, using **JSON specification**
 
 Some build-in vars are accessible under `wk` node like `{wk.platform}`
 
@@ -13,43 +13,32 @@ Some build-in vars are accessible under `wk` node like `{wk.platform}`
 ###### Example: 
 `-c src.cpp -o obj/{wk.platform}/`
 
+***
 
 You can set a variable using: 
+
 `-{YourVar}="Value"`
 
-You can set a variable only if is never assigned with colon `:`
-`-{YourVar}:="If_Not_Defined"`
+You can set a variable in case it has never been assigned, using the colon `:`
 
-
-
-## Form
-
-Variables **require** prefix followed by any uppercase letter
-
-Usual variables prefix:
-
-Prefix| Description | Example
---- | --- | ---
-**s** | String | -{sName} = "Bob"
-**p** | Path | -{pExe} = "C:/Project/"
-**n** | Number | -{nTotal} = 5
-**b** | Boolean | -{bIsBool} = true
-**a** | Array | -{aObj} = [obj1.cpp, obj2.cpp, ...]
-**w** | Wide ('/' separator) | -{wLib_GZE} = VLiance/GZE/v1.0
-
-_Note: There is no real check behind this, this is just for a conventional way_
+`-{YourVar}:="Set_If_Not_Defined"`
 
 ***
-# Built-in Vars List
+# Built-in Vars List `wk` node
 
-Variable beginning with '_' have internal use by Cwc and have default value. You can also redefine these variables.
 
 ***
-#### _wToolchain : ([Server]/Author/Name[Type]/[Version])
-Download & Set current Toolchain
-* Default Server: Github[/releases]
+#### {wk.module.(server)[Author/Name]}: 
+Download & Set Toolchains
+* gh is a subnode for the server ()
+
 ###### Example: 
-`-#Run Build.cwc -{_wToolchain}= VLianceTool/WebRT`
+`-{wk.module.gh[wkToolchain/WebRT]}=true
+
+###### or
+
+`-{wk.module.gh[wkToolchain/WebRT].version}=4.4<v<8.5
+
 
 ***
 #### _sPlatform : (Windows/Linux/Web_Emsc/Android/IOS/...)
