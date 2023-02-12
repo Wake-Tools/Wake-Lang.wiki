@@ -18,6 +18,7 @@ Example: **"-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.
 In addition, special identifier expanding multiple files
 
 `&`: To create multiple simultaneous command from a reference
+
 `~`: To paste the reference (without extension)
 
  **"-c  &*.cpp -o ~*.o `>` -o App.exe Src1.o Src2.o"**
