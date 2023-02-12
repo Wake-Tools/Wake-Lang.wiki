@@ -2,9 +2,8 @@ Welcome to the Wake lang wiki!
 
 Wake is a command line language
 * Send several commands simultaneously
-* Expands multiple files
-* Expands multiple commands
-* Expands variables
+* Expands multiple files / commands / variables
+* Load module JSON variables
 * Use directives
 
 ## Command line:
