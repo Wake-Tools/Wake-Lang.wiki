@@ -1,7 +1,7 @@
 ***
 # Using Vars
 
-You can define and using varaible inside commands
+You can define and use variable inside commands
 They are always inside bracket '{' '}'
 Variable are node, using JSON specification
 
