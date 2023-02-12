@@ -21,6 +21,7 @@ graph TD
     A -->|LibRT| B(Windows/)
     A -->|WebRT| D(Web_Emsc/)
     A -->|DroidRT| E(Android/)
+    A -->|ElfRT| E(Linux/)
 ```
 
 ***
