@@ -1,8 +1,13 @@
 Welcome to the Wake lang wiki!
 
-## Command line:
+Wake is a command line language
+* Send several commands simultaneously
+* Expands multiple files
+* Expands multiple commands
+* Expands variables
+* Use directives
 
-The main principle is to send several commands simultaneously, with the following separators:
+## Command line:
 
 `|` : Allows you to send commands simultaneously in multi-process. The output is guaranteed to be in the same order,
 so it's always the same result that is displayed
