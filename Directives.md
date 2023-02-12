@@ -10,7 +10,7 @@ Run a subscript
 
 ***
 #### #Launch 'File.(.wake/.w)'
-Launch will run script in is own memory, so variable set withing the script will not affect parent script
+Launch will run script in is own memory, so variable set within the script will not affect parent scripts
 
 ###### Example: 
 `-#Launch "build.wake"`
