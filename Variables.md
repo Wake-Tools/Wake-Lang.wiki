@@ -28,7 +28,7 @@ You can set a variable in case it has never been assigned, using the colon `:`
 
 
 ***
-#### {wk.module.(server)[Author/Name]}: 
+#### {wk.module.(server)[Author/Name]}
 Download & Set Toolchains
 
 ###### Example: 
@@ -36,31 +36,25 @@ Download & Set Toolchains
 
 ###### or
 
-`-{wk.module.gh[wkToolchain/WebRT].version}= 4.4<#<8.5`
+`-{wk.module.github[wkToolchain/WebRT].version}= 4.4<#<8.5`
 
 ***
-#### _sPlatform : (Windows/Linux/Web_Emsc/Android/IOS/...)
-Plateform name
-
+#### {wk.platform}
+Get/Set the target plateform name 
+> _Windows / Linux / Web_Emsc / Android / IOS / ..._
+* _Using the above example, the module WebRT set the {wk.platform} to "Web_Emsc"_
 ***
 
-#### _sOpt : (Debug/O2/O3/OS)
-Optimisation Level
-
 ***
-#### _pOutput: (Path)
-Current output directory
+#### {wk.opt}
+Get/Set the target Optimization Level
 
-***
-#### _pOutput_Bin: (Path)
-Current output binary directory
+> Debug / O2 / O3 / Os / Oz
 
+* _Indicate to the toolchain which level of optimization we want_
 ***
-#### _pProject: (Path)
-Current working directory
 
-***
-#### _pModule: (Path)
-Current module directory (Lib or Toolchain)
+#### {wk.workdir}
+Get/Set the Current working directory
 
 ***
