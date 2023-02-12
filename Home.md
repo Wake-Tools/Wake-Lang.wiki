@@ -53,3 +53,17 @@ Example (linking):
 Expand to:
 
 **-o App.exe Src1.o Src2.o**
+
+***
+### Examples
+***
+
+Full application build
+
+ **-c &.cpp -o ~.o `>` -o App.exe $.o**
+
+By folder
+
+ **-c src/& -o obj/~.o `>` -o App.exe obj/$**
+
+
