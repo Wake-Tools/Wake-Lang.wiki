@@ -11,7 +11,9 @@ so it's always the same result that is displayed
 
 So we can do something like **"buildObj `|` buildObj `>` Link"**
 
-Example: **"-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o"**
+Example:
+
+ **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
 
 ***
 
@@ -21,5 +23,11 @@ In addition, special identifier expanding multiple files
 
 `~`: To paste the reference (without extension)
 
- **"-c  &*.cpp -o ~*.o `>` -o App.exe Src1.o Src2.o"**
+Example (compile multiple files):
+
+ **-c  `&`.cpp -o `~`.o**
+
+Expand to
+
+**-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o**
 
