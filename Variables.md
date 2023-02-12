@@ -1,7 +1,7 @@
 ***
 # Using Vars
 
-You can define and use variable inside commands
+You can define and use variables inside commands or modules
 
 They are always inside bracket '{' '}'
 
