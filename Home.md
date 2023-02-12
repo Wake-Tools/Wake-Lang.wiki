@@ -29,7 +29,7 @@ Example:
 
 In addition, special identifier expanding multiple files
 
-`&`: To create multiple simultaneous command from a reference
+`&`: To create multiple simultaneous command from a reference  _(take all matching files and expand it to **multiple commands**)_
 
 `~`: To paste the reference (without extension)
 
@@ -44,7 +44,7 @@ Expand to:
 ***
 ### Expanding files
 ***
-`$`: To expand files
+`$`: To expand files _(take all matching files and expand in the **same command**)_
 
 Example (linking):
 
