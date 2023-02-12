@@ -21,7 +21,7 @@ In addition, special identifier expanding multiple files
 
 `&`: To create multiple simultaneous command from a reference  _(take all matching files and expand it to **multiple commands**)_
 
-`~`: To paste the reference (without extension)
+`~`: To paste the reference _(without extension)_
 
 Example _(compile multiple files)_:
 
