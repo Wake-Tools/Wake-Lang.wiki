@@ -2,8 +2,10 @@
 # Using Vars
 
 You can define and use variable inside commands
+
 They are always inside bracket '{' '}'
-Variable are node, using JSON specification
+
+Variables are nodes, using **JSON specification**
 
 Some build-in vars are accessible under `wk` node like `{wk.platform}`
 
