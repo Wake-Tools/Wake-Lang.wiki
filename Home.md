@@ -7,3 +7,8 @@
 * Use directives
 * Transparent module interchangeability
 
+***
+
+### [Next section --> Basics](https://github.com/Wake-Tools/Wake-Lang/wiki/Basics)
+
+***
