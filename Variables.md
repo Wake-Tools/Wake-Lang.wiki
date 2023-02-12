@@ -11,7 +11,7 @@ Some build-in vars are accessible under `wk` node like `{wk.platform}`
 
 
 ###### Example: 
-`-c src.cpp -o obj/{wk.platform}/MyProject/`
+`-c src.cpp -o obj/{wk.platform}/`
 
 
 You can set a variable using: 
