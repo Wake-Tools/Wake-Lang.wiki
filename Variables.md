@@ -25,7 +25,7 @@ You can set a variable in case it has never been assigned, using the colon `:`
 
 ***
 ***
-## _`wk` node:_
+## The _`wk` node:_
 ***
 #### {wk.module.(server)[Author/Name]}
 Active/Get Modules
