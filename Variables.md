@@ -11,7 +11,7 @@ Some build-in vars are accessible under `wk` node like `{wk.platform}`
 
 
 ###### Example: 
-`-c src.c -o obj/{wk.platform}/`
+`-c src/& -o obj/{wk.platform}/~`
 
 ***
 
