@@ -68,6 +68,6 @@ By folder
 
 ***
 
-(Next section -- Variables)[https://github.com/Wake-Tools/Wake-Lang/wiki/Variables]
+### [Next section -- Variables](https://github.com/Wake-Tools/Wake-Lang/wiki/Variables)
 
 
