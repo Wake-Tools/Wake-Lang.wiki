@@ -1,12 +1,15 @@
-Welcome to the Wake lang wiki!
+## Wake a command line language
 
-Wake is a command line language
+* Use any backend toolchain
 * Send several commands simultaneously
 * Expands multiple files / commands / variables
 * Load module JSON variables
 * Use directives
 
-## Command line:
+***
+### Usage
+***
+
 
 `|` : Allows you to send commands simultaneously in multi-process. The output is guaranteed to be in the same order,
 so it's always the same result that is displayed
@@ -19,6 +22,8 @@ Example:
 
  **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
 
+***
+### Expanding
 ***
 
 In addition, special identifier expanding multiple files
