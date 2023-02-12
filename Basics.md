@@ -16,7 +16,7 @@
 
 `>`: To make sequences, when it's necessary to wait for completion
 
-So we can do something like **"buildObj `|` buildObj `>` Link"**
+Then we can do something like **"buildObj `|` buildObj `>` Link"**
 
 Example:
 
