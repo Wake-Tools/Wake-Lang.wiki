@@ -13,7 +13,7 @@ Some build-in vars are accessible under `wk` node, like `{wk.platform}`
 ###### Example reading var: 
 `-c src/& -o obj/{wk.platform}/~`
 
-> Prevents object collision by creating specific folders
+> Prevents object collision by creating specific folders, (depend on active module)
 
 ```mermaid
 graph TD
