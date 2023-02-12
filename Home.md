@@ -48,7 +48,7 @@ Expand to:
 
 Example (linking):
 
-**-o App.exe $.o**
+**-o App.exe `$`.o**
 
 Expand to:
 
