@@ -44,7 +44,7 @@ Get/Set the target Plateform name
 * _Using the above example, the module WebRT set the {wk.platform} to "Web_Emsc"_
 
 ###### Example: 
-`-c src.cpp -o obj/{wk.platform}/`
+`-c src/& -o obj/{wk.platform}/~`
 
 ***
 
