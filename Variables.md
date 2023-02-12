@@ -24,9 +24,8 @@ You can set a variable in case it has never been assigned, using the colon `:`
 `-{YourVar}:="Set_If_Not_Defined"`
 
 ***
-# Built-in Vars List `wk` node
-
-
+***
+## _`wk` node:_
 ***
 #### {wk.module.(server)[Author/Name]}
 Active/Get Modules
@@ -40,7 +39,7 @@ Active/Get Modules
 
 ***
 #### {wk.platform}
-Get/Set the target plateform name 
+Get/Set the target Plateform name 
 > _Windows / Linux / Web_Emsc / Android / IOS / ..._
 * _Using the above example, the module WebRT set the {wk.platform} to "Web_Emsc"_
 ***
