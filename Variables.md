@@ -29,7 +29,7 @@ You can set a variable in case it has never been assigned, using the colon `:`
 
 ***
 #### {wk.module.(server)[Author/Name]}
-Download & Set Toolchains
+Active/Get Modules
 
 ###### Example: 
 `-{wk.module.github[wkToolchain/WebRT]}= true`
