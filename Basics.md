@@ -16,7 +16,7 @@
 
 `>`: To make sequences, when it's necessary to wait for completion
 
-Then we can do something like **"buildObj `|` buildObj `>` Link"**
+Then we can do something like **"build `|` build `>` Link"**
 
 Example _(C++ compilation)_:
 
