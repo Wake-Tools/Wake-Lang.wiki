@@ -21,4 +21,4 @@ Launch will run script in is own memory, so variable set within the script will 
 Copy a file or all folder files to a destination
 
 ###### Example: 
-`-#Copy "obj/file.dll" "bin/"`
+`-#Copy obj/file.dll bin/`
