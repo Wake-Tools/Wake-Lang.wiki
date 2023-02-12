@@ -30,15 +30,13 @@ You can set a variable in case it has never been assigned, using the colon `:`
 ***
 #### {wk.module.(server)[Author/Name]}: 
 Download & Set Toolchains
-* gh is a subnode for the server ()
 
 ###### Example: 
-`-{wk.module.gh[wkToolchain/WebRT]}=true
+`-{wk.module.github[wkToolchain/WebRT]}= true`
 
 ###### or
 
-`-{wk.module.gh[wkToolchain/WebRT].version}=4.4<v<8.5
-
+`-{wk.module.gh[wkToolchain/WebRT].version}= 4.4<#<8.5`
 
 ***
 #### _sPlatform : (Windows/Linux/Web_Emsc/Android/IOS/...)
