@@ -74,3 +74,9 @@ Get/Set the target Optimization Level
 Get/Set the Current working directory
 
 ***
+
+***
+
+### [Next section --> Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/Directives)
+
+***
