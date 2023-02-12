@@ -6,14 +6,14 @@ Directives are special commands inside argument, they begin with the hash symbol
 Run a subscript
 
 ###### Example: 
-`-#Run "script.w"`
+`-#Run script.w`
 
 ***
 #### #Launch 'File.(.wake/.w)'
 Launch will run script in is own memory, so variable set within the script will not affect parent scripts
 
 ###### Example: 
-`-#Launch "build.wake"`
+`-#Launch build.wake`
 
 ***
 
