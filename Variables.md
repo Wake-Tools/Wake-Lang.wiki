@@ -11,7 +11,7 @@ Some build-in vars are accessible under `wk` node like `{wk.platform}`
 
 
 ###### Example: 
-`-c src.cpp -o obj/{wk.platform}/`
+`-c src.c -o obj/{wk.platform}/`
 
 ***
 
@@ -57,9 +57,7 @@ Get/Set the target Optimization Level
 * _Indicate to the toolchain which level of optimization we want_
 
 ###### Example: 
-`-{wk.opt}=O2`
-`-c src.cpp -o obj/{wk.platform}_{wk.opt}/`
-
+`-{wk.opt}=O2 > -c src.c -o obj/{wk.platform}_{wk.opt}/`
 ***
 
 #### {wk.workdir}
