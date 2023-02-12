@@ -15,6 +15,10 @@ Some build-in vars are accessible under `wk` node like `{wk.platform}`
 You can set a variable using: 
 `-{YourVar}="Value"`
 
+You can set a variable only if is never assigned with colon `:`
+`-{YourVar}:="If_Not_Defined"`
+
+
 
 ## Form
 
