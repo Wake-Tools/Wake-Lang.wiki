@@ -9,7 +9,7 @@
 
 Then we can do something like **"build `|` build `>` Link"**
 
-Example _(C++ compilation)_:
+###### Example _(C++ compilation)_:
 
  **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
 
@@ -23,11 +23,11 @@ In addition, special identifier expanding multiple files
 
 `~`: To paste the reference _(without extension)_
 
-Example _(compile multiple files)_:
+###### Example _(compile multiple files)_:
 
  **-c  `&`.cpp -o `~`.o**
 
-Expand to:
+###### Expand to:
 
 **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o**
 
@@ -36,11 +36,11 @@ Expand to:
 ***
 `$`: To expand files _(take all matching files and expand in the **same command**)_
 
-Example _(linking)_:
+###### Example _(linking)_:
 
 **-o App.exe `$`.o**
 
-Expand to:
+###### Expand to:
 
 **-o App.exe Src1.o Src2.o**
 
@@ -48,11 +48,11 @@ Expand to:
 ### Examples
 ***
 
-Full application build
+###### Full application build
 
  **-c &.cpp -o ~.o `>` -o App.exe $.o**
 
-By folder
+###### By folder
 
  **-c src/& -o obj/~.o `>` -o App.exe obj/$**
 
