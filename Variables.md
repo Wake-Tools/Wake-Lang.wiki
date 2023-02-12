@@ -19,9 +19,9 @@ Some build-in vars are accessible under `wk` node, like `{wk.platform}`
 graph TD
     A(obj/)
     A -->|LibRT| B(Windows/)
+    A -->|ElfRT| F(Linux/)
     A -->|WebRT| D(Web_Emsc/)
     A -->|DroidRT| E(Android/)
-    A -->|ElfRT| F(Linux/)
 ```
 
 ***
