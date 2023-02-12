@@ -1,4 +1,4 @@
-## Wake a command line language
+## Wake, a command line language
 
 * Use any backend module (ie toolchain)
 * Send several commands simultaneously
@@ -23,7 +23,7 @@ Example:
  **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
 
 ***
-### Expanding
+### Expanding Commands
 ***
 
 In addition, special identifier expanding multiple files
@@ -36,7 +36,19 @@ Example (compile multiple files):
 
  **-c  `&`.cpp -o `~`.o**
 
-Expand to
+Expand to:
 
 **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o**
 
+***
+### Expanding files
+***
+`$`: To expand files
+
+Example (linking):
+
+**-o App.exe $.o**
+
+Expand to:
+
+**-o App.exe Src1.o Src2.o**
