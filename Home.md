@@ -5,6 +5,7 @@
 * Expands multiple files / commands / variables
 * Load module JSON config
 * Use directives
+* Transparent module interchangeability
 
 ***
 ### Usage
