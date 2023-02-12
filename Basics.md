@@ -66,4 +66,8 @@ By folder
 
  **-c src/& -o obj/~.o `>` -o App.exe obj/$**
 
+***
+
+Next section: Variables
+
 
