@@ -42,6 +42,10 @@ Active/Get Modules
 Get/Set the target Plateform name 
 > _Windows / Linux / Web_Emsc / Android / IOS / ..._
 * _Using the above example, the module WebRT set the {wk.platform} to "Web_Emsc"_
+
+###### Example: 
+`-c src.cpp -o obj/{wk.platform}/`
+
 ***
 
 ***
@@ -51,6 +55,11 @@ Get/Set the target Optimization Level
 > Debug / O2 / O3 / Os / Oz
 
 * _Indicate to the toolchain which level of optimization we want_
+
+###### Example: 
+`-{wk.opt}=O2`
+`-c src.cpp -o obj/{wk.platform}_{wk.opt}/`
+
 ***
 
 #### {wk.workdir}
