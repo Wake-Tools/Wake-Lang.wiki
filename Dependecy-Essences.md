@@ -51,9 +51,9 @@ flowchart LR
 
 **-c src/& -o `[`obj/~.o`]`**
 
-> this will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
+> This will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
 
-> then when we re-execute the compilation, a additional check will be made with additional information from `.temp` file _(i.e. did we call the same exact command line?)_
+> Then when we re-execute the compilation, a additional check will be made with information from `.temp` file _(i.e. did we call the same exact command line?)_
 
 ***
 ##### File dependency
