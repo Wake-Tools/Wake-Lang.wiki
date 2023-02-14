@@ -105,15 +105,16 @@ So the command remain the same _(wake will manage if command executed or not)_
 
 During development we add/remove sources files. Then in our object folder sometime we got extra files, which can be mistakenly included during the linkage phase. So you can face to multiple definition errors or extra work for linker.
 
-
+***
 ### How can we detect extra files, if multiple sources, from different location, build to the same output folder?
+***
 
 When a file is build in a verification way:
 > **-c src/Fl.c -o `[`obj/Fl.o`]`**   
 
 It will create a `Fl_o.temp` with posix time information of the moment of is execution or is non-execution (in case of skipping)
 
-When a .wake file is launch, it create a new session with is start build compilation time
+When a .wake file is launch, it create a new session with is start build time
 
 ###### Solution is by explicitly specifying as verification file
 
