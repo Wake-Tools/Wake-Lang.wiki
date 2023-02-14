@@ -41,7 +41,7 @@ flowchart LR
 ***
 #### Wake will skip execution line:
 
-* if it's specified has a verification files inside `[` `]`
+* if it's specified has verification files, when inside bracket `[` `]`
 
 ###### Example _(File modification analyses)_:
 
