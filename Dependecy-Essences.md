@@ -14,7 +14,7 @@ Despite how intuitive it's is, we face some problems, that is not so easy to res
 
 ##### First compilation, a new object file is created `Fl.o`
 
-**-c src/Fl.c -o obj/Fl.o**
+> **-c src/Fl.c -o obj/Fl.o**
 
 ```mermaid
 flowchart LR
@@ -27,7 +27,7 @@ flowchart LR
 
 ***
 ##### Othewise, if `Fl.o` already exist:
-**-c src/Fl.c -o obj/Fl.o**
+> **-c src/Fl.c -o obj/Fl.o**
 
 ```mermaid
 flowchart LR
@@ -45,15 +45,15 @@ flowchart LR
 
 ###### Example _(File modification analyses)_:
 
-**-c src/Fl.c -o `[`obj/Fl.o`]`**
+> **-c src/Fl.c -o `[`obj/Fl.o`]`**
 
 ###### or
 
-**-c src/& -o `[`obj/~.o`]`**
+> **-c src/& -o `[`obj/~.o`]`**
 
-> This will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
+###### This will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
 
-> Then when we re-execute the compilation, a additional check will be made with information from `.temp` file _(i.e. did we call the same exact command line?)_
+###### Then when we re-execute the compilation, a additional check will be made with information from `.temp` file _(i.e. did we call the same exact command line?)_
 
 ***
 ### File dependency
@@ -64,13 +64,13 @@ But if my file depend on another file, and if this one is modified, what happens
 The `.o` file will not be regenerate, so you final binary will contain old version mixed with possibly newer sources files, 
 and this can be very confusing with hazard execution
 
-the most simple way to solve this is to clean (or delete) theses temp objects, 
+The most simple way to solve this is to clean (or delete) theses temp objects, 
 but this not solve compilation time we can save, if a proper detection was made
 
 ***
 ##### Detect dependency
 
-**-c src/Fl.c -o `[`obj/Fl.o`]`**
+> **-c src/Fl.c -o `[`obj/Fl.o`]`**
 
 ```mermaid
 flowchart LR
@@ -106,6 +106,24 @@ So the command remain the same _(wake will manage if command executed or not)_
 During development we add/remove sources files. Then in our object folder sometime we got extra files, which can be mistakenly included during the linkage phase. So you can face to multiple definition errors or extra work for linker.
 
 
-###### How can we detect extra files if sources from different location build to the same output folder?
+### How can we detect extra files, if multiple sources, from different location, build to the same output folder?
 
+When a file is build in a verification way:
+> **-c src/Fl.c -o `[`obj/Fl.o`]`**   
 
+It will create a `Fl_o.temp` with posix time information of the moment of is execution or is non-execution (in case of skipping)
+
+When a .wake file is launch, it create a new session with is start build compilation time
+
+###### Solution is by explicitly specifying as verification file
+
+**-o App.exe [obj/`$`]**
+
+Then with this simple comparison of the time, it will give the correct list of files to link
+
+***
+### Why no Clean command?
+***
+Because deletion is a risky operation, and it's not the correct way to handle the problem
+
+If you really want to make sure of using a fresh compilation, then you can delete the object folder manually, or by another language script
