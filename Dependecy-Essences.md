@@ -8,8 +8,9 @@ So it's important to detect files that was already compiled, to prevent redoing 
 
 Despite how intuitive it's is, we face some problems that is not so easy to resolve
 
-
+***
 ### File modification
+***
 
 If we compile Fl.c to Fl.o
 
@@ -31,8 +32,9 @@ this will create a .d file along side the generated file
 
 then when we re-execute the compilation, a additional check will be made with  information in the `.d` file _(i.e. did we call the same exact command line?)_
 
-
+***
 ##### File dependency
+***
 
 But if my file depend on another file, and if this one is modified, what happens?
 
@@ -42,7 +44,14 @@ and this can be very confusing with hazard execution
 the most simple way to solve this is to clean (or delete) theses temp object, 
 but this not solve compilation time we can save if a proper detection was made
 
+***
 ###### Detect dependency
+***
 
+```mermaid
+graph TD
+    SRC -. include .-> HEADER(Fl.h) 
+    SRC(Fl.c) -- compile --> OUT(Fl.o/)
+```
 
 
