@@ -56,7 +56,7 @@ flowchart LR
 > Then when we re-execute the compilation, a additional check will be made with information from `.temp` file _(i.e. did we call the same exact command line?)_
 
 ***
-##### File dependency
+### File dependency
 ***
 
 But if my file depend on another file, and if this one is modified, what happens?
@@ -68,8 +68,9 @@ the most simple way to solve this is to clean (or delete) theses temp objects,
 but this not solve compilation time we can save, if a proper detection was made
 
 ***
-###### Detect dependency
-***
+##### Detect dependency
+
+**-c src/Fl.c -o `[`obj/Fl.o`]`**
 
 ```mermaid
 flowchart LR
