@@ -57,17 +57,17 @@ graph TD
     SRC-- compile --> OUT
 ```
 
-* Fl.h is modified, in this case Fl.c must be recompiled
+* `Fl.h` is modified, in this case `Fl.c` must be recompiled
 
 ###### How can we detect that?
 
 Some compiler have special commands to export file dependency list after compilation was made.
 
-This is exactly what we need. First time file is compiled, then we check if any of the dependency was modified meanwhile
+This is exactly what we need. First time file is compiled, then check if any of the dependency was modified meanwhile
 
 ###### Who manage it?
 
-Well this job is reserved to the current active toolchain configuration, who decide on which command/action to make (based on file type) in order to get this list.
+Well this job is reserved to the current active toolchain configuration, who decide action to made (based on file type) in order to get this list.
 
 So the command remain the same as above _(wake will manage if we send the command or not to the compiler)_:
 
