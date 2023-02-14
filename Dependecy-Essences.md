@@ -19,25 +19,33 @@ flowchart LR
     SRC-- compile --> OUT
 ```
 
-* `Fl.c` is modified, in this case it must be recompiled
+* `Fl.c` is modified, in this case it must be recompiled as usually
 
-> So if Fl.c is not modified, wake skip (re)compilation
 
-#### (wake will skip execution line):
+```mermaid
+flowchart LR
+    SRC[Fl.c]
+    OUT[(Fl.o)] 
+    SRC-- skip --> OUT
+```
+
+* So if Fl.c is not modified, we want to skip (re)compilation
+
+#### Wake will skip execution line:
 
 * if it's specified has a verification files inside `[` `]`
+
+###### Example _(File modification analyses)_:
 
 **-c src/Fl.c -o `[`obj/Fl.o`]`**
 
 ###### or
 
-
 **-c src/& -o `[`obj/~.o`]`**
 
+this will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
 
-this will create a .d file along side the generated file
-
-then when we re-execute the compilation, a additional check will be made with  information in the `.d` file _(i.e. did we call the same exact command line?)_
+then when we re-execute the compilation, a additional check will be made with additional information from `.temp` file _(i.e. did we call the same exact command line?)_
 
 ***
 ##### File dependency
