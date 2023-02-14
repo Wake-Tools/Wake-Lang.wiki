@@ -12,7 +12,7 @@ Despite how intuitive it's is, we face some problems, that is not so easy to res
 ### File modification?
 ***
 
-First compilation, a new object file is created `Fl.o`
+##### First compilation, a new object file is created `Fl.o`
 
 **-c src/Fl.c -o obj/Fl.o**
 
@@ -25,17 +25,20 @@ flowchart LR
 
 * `Fl.c` never been compiled or it's modified, in this case it must be compiled as usually
 
-###### Othewise, if `Fl.o` already exist:
+***
+##### Othewise, if `Fl.o` already exist:
+**-c src/Fl.c -o obj/Fl.o**
 
 ```mermaid
 flowchart LR
     SRC[Fl.c]
     OUT[(Fl.o)] 
-    SRC-- skip --> OUT
+    SRC-. skip .- OUT
 ```
 
 * So if Fl.c is not modified, we want to skip (re)compilation
 
+***
 #### Wake will skip execution line:
 
 * if it's specified has a verification files inside `[` `]`
