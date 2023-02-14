@@ -6,16 +6,16 @@ Compilation time is often long process, and heavy resource consumption
 
 So it's important to detect files that was already compiled, to prevent redoing the work
 
-Despite how intuitive it's is, we face somes problems that is not so easy to resolve
+Despite how intuitive it's is, we face some problems that is not so easy to resolve
 
 
 ### File modification
 
 If we compile Fl.c to Fl.o
 
-So if Fl.c is modified, we will skip compilation, 
+So if Fl.c is modified, we skip compilation
 
-#### (wake will skip execution line)
+#### (wake will skip execution line):
 
 * if it's specified has a verification folder inside `[` `]`
 
@@ -40,8 +40,9 @@ The `.o` file will not be regenerate, so you final binary will contain old versi
 and this can be very confusing with hazard execution
 
 the most simple way to solve this is to clean (or delete) theses temp object, 
-but this not solve the time we can save if a proper detection was made
+but this not solve compilation time we can save if a proper detection was made
 
+###### Detect dependency
 
 
 
