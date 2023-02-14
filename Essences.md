@@ -35,7 +35,9 @@ then when we re-execute the compilation, a additional check will be made with th
 
 ##### File dependency
 
+But if my file depend on another file, and if this one is modified, what happens?
 
+The `.o` file will not be regenerate, so you final binary will contain old version of the compiled file, and very confusing on the hazard execution
 
 
 
