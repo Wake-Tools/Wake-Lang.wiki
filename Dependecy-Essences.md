@@ -18,7 +18,7 @@ So if Fl.c is modified, we skip (re)compilation
 
 #### (wake will skip execution line):
 
-* if it's specified has a verification folder inside `[` `]`
+* if it's specified has a verification files inside `[` `]`
 
 **-c src/Fl.c -o `[`obj/Fl.o`]`**
 
