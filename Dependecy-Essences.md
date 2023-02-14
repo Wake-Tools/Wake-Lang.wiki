@@ -93,9 +93,11 @@ This is exactly what we need. First time file is compiled, then check if any of 
 
 Well this job is reserved to the current active toolchain configuration, who decide action to made (based on file type) in order to get this list.
 
-So the command remain the same as above _(wake will manage if command executed or not)_:
+So the command remain the same _(wake will manage if command executed or not)_
 
-**-c src/Fl.c -o `[`obj/Fl.o`]`**
-
+***
+### Extra unwanted files
+***
+During development we add/remove sources files. Then in our object folder sometime we got extra files, which can be mistakenly included during the linkage phase
 
 
