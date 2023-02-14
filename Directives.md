@@ -1,3 +1,11 @@
+***
+***
+***
+# Direction are removed by design (for simplicity)
+***
+***
+***
+
 Directives are special commands inside argument, they begin with the hash symbol (#)
 ### List of directives:
 
