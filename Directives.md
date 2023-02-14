@@ -1,7 +1,7 @@
 ***
 ***
 ***
-# Direction are removed by design (for simplicity)
+# Directives are removed by design (for simplicity)
 ***
 ***
 ***
