@@ -50,11 +50,9 @@ but this not solve compilation time we can save if a proper detection was made
 
 ```mermaid
 graph TD
-
     HEADER[[Fl.h]]
-    SRC{{Fl.c}}
+    SRC[Fl.c]
     OUT[(Fl.o)] 
-
     SRC -. include .-> HEADER
     SRC-- compile --> OUT
 ```
