@@ -98,6 +98,14 @@ So the command remain the same _(wake will manage if command executed or not)_
 ***
 ### Extra unwanted files
 ***
-During development we add/remove sources files. Then in our object folder sometime we got extra files, which can be mistakenly included during the linkage phase
+###### Considering linkage command :
+**-o App.exe obj/`$`**
+
+> Remainder: `$` will expand all file in all folder & sub-folder in the same command _(e.i. `-o App.exe obj/Fl.o`)_
+
+During development we add/remove sources files. Then in our object folder sometime we got extra files, which can be mistakenly included during the linkage phase. So you can face to multiple definition errors or extra work for linker.
+
+
+###### How can we detect extra files if sources from different location build to the same output folder?
 
 
