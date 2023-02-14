@@ -37,7 +37,11 @@ then when we re-execute the compilation, a additional check will be made with th
 
 But if my file depend on another file, and if this one is modified, what happens?
 
-The `.o` file will not be regenerate, so you final binary will contain old version of the compiled file, and very confusing on the hazard execution
+The `.o` file will not be regenerate, so you final binary will contain old version mixed with new files, and this can be very confusing on the hazard execution on wich sources is up to date
+
+the most simple way to solve this is to clean (or delete) theses temp object, 
+but this not solve the time we can save if a proper detection was made
+
 
 
 
