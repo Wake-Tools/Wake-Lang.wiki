@@ -25,7 +25,7 @@ flowchart LR
 
 * `Fl.c` never been compiled or it's modified, in this case it must be compiled as usually
 
-###### Othewise if `Fl.o` already exist:
+###### Othewise, if `Fl.o` already exist:
 
 ```mermaid
 flowchart LR
