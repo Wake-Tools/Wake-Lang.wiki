@@ -69,7 +69,7 @@ This is exactly what we need. First time file is compiled, then check if any of 
 
 Well this job is reserved to the current active toolchain configuration, who decide action to made (based on file type) in order to get this list.
 
-So the command remain the same as above _(wake will manage if we send the command or not to the compiler)_:
+So the command remain the same as above _(wake will manage if command executed or not)_:
 
 **-c src/Fl.c -o `[`obj/Fl.o`]`**
 
