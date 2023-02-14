@@ -2,7 +2,7 @@
 ### Is it Already build?
 ***
 
-Compilation time is often long process and heavy resource consumption
+Compilation time is often **long process** and heavy **resource consumption**
 
 So it's important to detect files that was already compiled, to prevent redoing all the work
 
@@ -12,7 +12,9 @@ Despite how intuitive it's is, we face some problems, that is not so easy to res
 ### File modification?
 ***
 
-First compilation, a new object file is created
+First compilation, a new object file is created `Fl.o`
+
+**-c src/Fl.c -o obj/Fl.o**
 
 ```mermaid
 flowchart LR
@@ -23,6 +25,7 @@ flowchart LR
 
 * `Fl.c` never been compiled or it's modified, in this case it must be compiled as usually
 
+###### Othewise:
 
 ```mermaid
 flowchart LR
