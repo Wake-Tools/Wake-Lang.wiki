@@ -12,9 +12,16 @@ Despite how intuitive it's is, we face some problems, that is not so easy to res
 ### File modification
 ***
 
-If we compile Fl.c to Fl.o
+```mermaid
+flowchart LR
+    SRC[* Fl.c]
+    OUT[(Fl.o)] 
+    SRC-- compile --> OUT
+```
 
-So if Fl.c is modified, we skip (re)compilation
+* `Fl.c` is modified, in this case it must be recompiled
+
+> So if Fl.c is not modified, wake skip (re)compilation
 
 #### (wake will skip execution line):
 
@@ -49,7 +56,7 @@ but this not solve compilation time we can save, if a proper detection was made
 ***
 
 ```mermaid
-graph TD
+flowchart LR
     HEADER[[* Fl.h]]
     SRC[Fl.c]
     OUT[(Fl.o)] 
