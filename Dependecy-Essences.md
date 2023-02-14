@@ -12,6 +12,8 @@ Despite how intuitive it's is, we face some problems, that is not so easy to res
 ### File modification
 ***
 
+First compilation, a new object file is created
+
 ```mermaid
 flowchart LR
     SRC[* Fl.c]
@@ -19,7 +21,7 @@ flowchart LR
     SRC-- compile --> OUT
 ```
 
-* `Fl.c` is modified, in this case it must be recompiled as usually
+* `Fl.c` never been compiled or it's modified, in this case it must be compiled as usually
 
 
 ```mermaid
@@ -43,9 +45,9 @@ flowchart LR
 
 **-c src/& -o `[`obj/~.o`]`**
 
-this will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
+> this will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
 
-then when we re-execute the compilation, a additional check will be made with additional information from `.temp` file _(i.e. did we call the same exact command line?)_
+> then when we re-execute the compilation, a additional check will be made with additional information from `.temp` file _(i.e. did we call the same exact command line?)_
 
 ***
 ##### File dependency
