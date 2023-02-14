@@ -6,8 +6,8 @@ Compilation time is often long process, and heavy resource consumption
 
 So it's important to detect files that was already compiled, to prevent redoing the work
 
+Despite how intuitive it's is, we face some problem that is not so easy to resolve
 
-Despite how intuitive it's is, we face some problem that not so easy to resolve
 
 ### File modification
 
@@ -19,14 +19,22 @@ So if Fl.c is modified, we will skip compilation,
 
 * if it's specified has a verification folder inside `[` `]`
 
- **-c src/& -o [obj/~.o] **
+**-c src/Fl.c -o `[`obj/Fl.o`]`**
 
-this will create a file .d along side the temp file
+###### or
+
+
+**-c src/& -o `[`obj/~.o`]`**
+
+
+
+this will create a .d file along side the temp file
 
 then when we re-execute the compilation, a additional check will be made with the .d (did we call the same exact command line?)
 
 
 ##### File dependency
+
 
 
 
