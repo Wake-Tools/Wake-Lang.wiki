@@ -3,7 +3,7 @@
 
 You can define and use variables inside commands or modules
 
-They are always inside bracket `{` `}`
+They are always inside bracket `{` `}` and can be recursive {{select_var_from_var}}
 
 Variables are **nodes**, using **JSON specification**
 
