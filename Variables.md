@@ -48,7 +48,7 @@ Active/Get Modules
 
 ###### or
 
-`-{wk.module.github[wkToolchain/WebRT].version}= 4.4<#<8.5`
+`-{wk.module.github[wkToolchain/WebRT]}= 4.4<#<8.5`
 
 ***
 #### {wk.platform}
