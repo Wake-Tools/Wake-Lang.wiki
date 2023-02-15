@@ -1,4 +1,4 @@
-### Considere these files
+### Consider these files
 
 ```mermaid
 flowchart LR
@@ -12,7 +12,6 @@ flowchart LR
 OUT1 -- link--> APP
 OUT2 -- link--> APP
 ```
-
 
 ***
 ### Commands
