@@ -30,7 +30,7 @@ You can set a variable using:
 
 `-{YourVar}="Value"`
 
->  _Note: setting vars always begin with `-`_
+> _Setting vars always begin with `-`_
 
 You can set a variable in case it has never been assigned, using the colon `:`
 
@@ -46,9 +46,11 @@ Active/Get Modules
 ###### Example: 
 `-{wk.module.github[wkToolchain/WebRT]}= true`
 
-###### or
+###### or by version
 
 `-{wk.module.github[wkToolchain/WebRT]}= 4.4<#<8.5`
+
+> _Version always use left `<` and '#'_
 
 ***
 #### {wk.platform}
