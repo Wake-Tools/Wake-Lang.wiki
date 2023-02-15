@@ -2,4 +2,4 @@
 Language :
 * [Basics](https://github.com/Wake-Tools/Wake-Lang/wiki/Basics)
 * [Variables](https://github.com/Wake-Tools/Wake-Lang/wiki/Variables)
-* [Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/Directives)
+* [Dependecy-Essences](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
