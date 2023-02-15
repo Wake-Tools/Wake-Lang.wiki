@@ -7,8 +7,8 @@ flowchart LR
     OUT1[(Src1.o)] 
     OUT2[(Src2.o)]
     APP[(App.exe)]
-    SRC1-- compile --> OUT1
-    SRC2-- compile --> OUT2
+    SRC1-- build --> OUT1
+    SRC2-- build --> OUT2
 OUT1 -- link--> APP
 OUT2 -- link--> APP
 ```
