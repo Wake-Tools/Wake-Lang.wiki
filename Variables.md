@@ -50,7 +50,7 @@ Active/Get Modules
 
 `-{wk.module.github[wkToolchain/WebRT]}= 4.4<#<8.5`
 
-> _Version always use left `<` and '#'_
+> _Version always use left `<` and `#`_
 
 ***
 #### {wk.platform}
