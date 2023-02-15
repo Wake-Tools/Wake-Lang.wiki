@@ -26,9 +26,11 @@ graph TD
 
 ***
 
-You can set a variable using: 
+You can set a variable using:
 
 `-{YourVar}="Value"`
+
+>  _Note: setting vars always begin with `-`_
 
 You can set a variable in case it has never been assigned, using the colon `:`
 
