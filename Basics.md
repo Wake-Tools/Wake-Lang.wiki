@@ -1,3 +1,19 @@
+### Considere these files
+
+```mermaid
+flowchart LR
+    SRC1[Src1.cpp]
+    SRC2[Src2.cpp]
+    OUT1[(Src1.o)] 
+    OUT2[(Src2.o)]
+    APP[(App.exe)]
+    SRC1-- compile --> OUT1
+    SRC2-- compile --> OUT2
+OUT1 -- link--> APP
+OUT2 -- link--> APP
+```
+
+
 ***
 ### Commands
 ***
