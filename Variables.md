@@ -82,6 +82,6 @@ Get/Set the Current working directory
 
 ***
 
-### [Next section --> Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
+### [Next section --> Dependecy-Essences](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
 
 ***
