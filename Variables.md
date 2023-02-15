@@ -3,9 +3,9 @@
 
 You can define and use variables inside commands or modules
 
-They are always inside bracket `{` `}` and can be recursive {{var_from_var}}
+They are always inside bracket `{` `}` and can be recursive `{{var_from_var}}`
 
-Variables are **nodes**, using **JSON specification**
+Variables are **nodes**, using **JSON representation** : `{root.element[5].data}`
 
 Some build-in vars are accessible under `wk` node, like `{wk.platform}`
 
