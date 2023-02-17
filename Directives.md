@@ -33,7 +33,7 @@
 
 > Use `-#` for inside argument execution followed by `(` `)` for it's own sub arguments
 
-###### Example (re-execute the command waiting for a input): 
+###### Example (re-execute the command, waiting for any input): 
 `#adb shell pidof -s {pck_name} -#RetryForInput`
 
 ###### Example with sub-param (close when receiving a specific output): 
