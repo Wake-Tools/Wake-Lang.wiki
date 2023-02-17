@@ -5,14 +5,14 @@
 ### Directives according to its extension:
 ***
 
-#### '#ModuleAlias'
+#### `#`ModuleAlias
 Use modules alias
 > when the directive has no extension, it takes the alias of executables according to active modules
 
-#### '#File(.w)'
+#### `#`File(.w)
 Run a subscript in the same memory session
 
-#### '#File(.wake)'
+#### `#`File(.wake)
 Launch a script in is own memory, so variable set within the script will not affect parent scripts
 
 > .wake make the current working directory along side the file
