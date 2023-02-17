@@ -58,6 +58,10 @@
 ###### Example: 
 `#ndk-stack -sym {abi} [<#adb logcat -b crash -v time -d ]`
 
+###### or (if adb is the active directive) 
+
+`#ndk-stack -sym {abi} [< logcat -b crash -v time -d ]`
+
 ***
 ### Build-in directives :
 ***
