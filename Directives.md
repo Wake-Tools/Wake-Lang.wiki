@@ -62,6 +62,11 @@
 
 `#ndk-stack -sym {abi} [< logcat -b crash -v time -d ]`
 
+> In input mode square bracket location doesn't matter
+
+###### Example: 
+#View[<adb logcat] -CloseOn "*beginning of crash*"
+
 ***
 ### Build-in directives :
 ***
