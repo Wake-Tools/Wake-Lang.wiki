@@ -10,13 +10,13 @@ Use modules alias
 > when the directive has no extension, it takes the alias of executables according to active modules
 
 #### `#`File(.w)
-Run a subscript in the same memory session
+> Run a subscript in the same memory session
 
 ###### Example (run script.w): 
 `#script.w`
 
 #### `#`File(.wake)
-Launch a script in is own memory, so variable set within the script will not affect parent scripts
+> Launch a script in is own memory, so variable set within the script will not affect parent scripts
 
 ###### Example (run build.wake with is own session variable): 
 `#build.wake -{mode}=debug`
