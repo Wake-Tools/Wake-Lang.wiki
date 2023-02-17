@@ -1,11 +1,8 @@
 ***
 Directives are program invocations, they start with the hash symbol (`#`)
 ***
-
-### List of directives:
-
 ***
-#### Directives according to its extension:
+### Directives according to its extension:
 ***
 
 #### '#File'
@@ -28,7 +25,7 @@ Run any executable
 `-#Run script.w`
 
 ***
-#### Directives inside argument:
+### Directives inside argument:
 ***
 
 > Use `-#` for inside argument execution followed by `(` `)` for it's own arguments
@@ -49,9 +46,9 @@ Run any executable
 
 
 ***
-Some directives come with wake (as separate executable file, or build-in), here there are:
+### Build-in directives :
 ***
-> note that search path work on this order: current working directory, then the Wake directory
+> note that search path work on this order: current working directory, then wake directives
 
 #### #Copy 'Source' 'Destination'
 Copy a file or all folder files to a destination
