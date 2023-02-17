@@ -36,7 +36,7 @@
 ###### Example (re-execute the command, waiting for any input): 
 `#adb shell pidof -s {pck_name} -#RetryForInput`
 
-###### Example with sub-param (close when receiving a specific output): 
+###### Example with sub-param (close when receiving a specific input): 
 `#adb logcat -#CloseWhen("beginning of crash")`
 
 > Use `[#` `]` for retrieving output of the sub-process
