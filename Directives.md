@@ -12,8 +12,14 @@ Use modules alias
 #### `#`File(.w)
 Run a subscript in the same memory session
 
+###### Example (run script.w): 
+`#script.w
+
 #### `#`File(.wake)
 Launch a script in is own memory, so variable set within the script will not affect parent scripts
+
+###### Example (run build.wake with is own session variable): 
+`#build.wake -{mode}=debug`
 
 > .wake make the current working directory along side the file
 
@@ -21,8 +27,6 @@ Launch a script in is own memory, so variable set within the script will not aff
 Run any executable
 ***
 
-###### Example (run script.w with a variable): 
-`#script.w -{mode}=debug`
 
 ***
 ### Directives inside argument:
