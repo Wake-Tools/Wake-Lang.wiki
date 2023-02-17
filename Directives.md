@@ -1,6 +1,6 @@
 ***
 > Directives are program invocations, they start with the hash symbol (`#`)
-***
+
 ***
 ### Directives according to its extension:
 ***
@@ -24,8 +24,6 @@
 
 #### '#File(.exe/.bat/...)'
 > Run any executable or script
-***
-
 
 ***
 ### Directives inside argument:
@@ -38,6 +36,8 @@
 
 ###### Example with sub-param (close when receiving a specific input): 
 `#adb logcat -#CloseWhen("beginning of crash")`
+
+***
 
 > Use `[#` `]` for retrieving output of the sub-process
 
