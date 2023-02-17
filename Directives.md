@@ -60,12 +60,12 @@ Copy a file or all folder files to a destination
 `#Copy lib/file.dll bin/`
 
 ###### or: 
-`#Copy "lib/file.dll bin/new_name.dll`
+`#Copy lib/file.dll bin/new_name.dll`
 
 ###### or: 
-`#Copy "rc folder/" bin/`
-***
+`#Copy "folder to copy/" bin/`
 
+***
 
 ### [Next section --> Dependecy-Essences](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
 
