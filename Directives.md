@@ -47,7 +47,7 @@
 `#adb logcat --pid=[#adb shell pidof -s {sPckName}]`
 
 ###### or (if adb is the active directive) 
-`logcat --pid=[# shell pidof -s {sPckName}]`
+`logcat --pid=[shell pidof -s {sPckName}]`
 
 ***
 ### Directives feedback input:
