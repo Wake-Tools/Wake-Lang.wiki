@@ -23,7 +23,7 @@
 > (**.wake** set the current working directory along side the file)
 
 #### '#File(.exe/.bat/...)'
-Run any executable
+> Run any executable or script
 ***
 
 
