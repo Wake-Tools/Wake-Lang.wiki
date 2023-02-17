@@ -5,7 +5,7 @@
 ### Directives according to its extension:
 ***
 
-#### '#File'
+#### '#ModuleAlias'
 Use modules alias
 > when the directive has no extension, it takes the alias of executables according to active modules
 
