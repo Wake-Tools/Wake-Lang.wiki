@@ -15,7 +15,7 @@
 `#script.w`
 
 #### `#`File(.wake)
-> Launch a script in is own memory, so variable set within the script will not affect parent scripts
+> Launch a script in is own memory, so variable set within the script doesn't affect parent scripts
 
 ###### Example (run build.wake with is own session variable): 
 `#build.wake -{mode}=debug`
