@@ -56,7 +56,7 @@
 > Use `[<` `]` for retrieving output of the sub-process
 
 ###### Example: 
-`#ndk-stack -sym {abi} [<#adb logcat -b crash -v time -d ]`
+`#ndk-stack -sym {abi} [<adb logcat -b crash -v time -d ]`
 
 ###### or (if adb is the active directive) 
 
