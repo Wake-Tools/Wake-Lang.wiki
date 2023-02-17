@@ -53,7 +53,7 @@
 ### Directives feedback as input (Connect 2 application):
 ***
 
-> Use `[<#` `]` for retrieving output of the sub-process
+> Use `[<` `]` for retrieving output of the sub-process
 
 ###### Example: 
 `#ndk-stack -sym {abi} [<#adb logcat -b crash -v time -d ]`
