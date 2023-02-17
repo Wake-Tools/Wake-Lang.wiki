@@ -21,8 +21,8 @@ Launch a script in is own memory, so variable set within the script will not aff
 Run any executable
 ***
 
-###### Example: 
-`-#Run script.w`
+###### Example (run script.w with a variable): 
+`#script.w -{mode}=debug`
 
 ***
 ### Directives inside argument:
