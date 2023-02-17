@@ -57,7 +57,10 @@
 Copy a file or all folder files to a destination
 
 ###### Example: 
-`#Copy obj/file.dll bin/`
+`#Copy lib/file.dll bin/`
+
+###### or: 
+`#Copy "lib/file.dll bin/new_name.dll`
 
 ###### or: 
 `#Copy "rc folder/" bin/`
