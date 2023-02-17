@@ -1,5 +1,5 @@
 ***
-Directives are program invocations, they start with the hash symbol (`#`)
+> Directives are program invocations, they start with the hash symbol (`#`)
 ***
 ***
 ### Directives according to its extension:
