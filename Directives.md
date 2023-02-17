@@ -42,10 +42,10 @@ Run any executable
 > Use `[#` `]` for retrieving output of the sub-process
 
 ###### Example: 
->#adb logcat --pid=[#adb shell pidof -s {sPckName}]
+`#adb logcat --pid=[#adb shell pidof -s {sPckName}]`
 
 ###### or (if adb is the active directive) 
->logcat --pid=[# shell pidof -s {sPckName}]
+`logcat --pid=[# shell pidof -s {sPckName}]`
 
 
 ***
