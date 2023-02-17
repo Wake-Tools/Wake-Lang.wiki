@@ -6,8 +6,8 @@
 ***
 
 #### '#File'
-Use module alias (
-> when the directive has no extension, it takes the current active module's executable
+Use modules alias
+> when the directive has no extension, it takes the alias of executables according to active modules
 
 #### '#File(.w)'
 Run a subscript in the same memory session
@@ -30,10 +30,10 @@ Run any executable
 
 > Use `-#` for inside argument execution followed by `(` `)` for it's own arguments
 
-###### Examples: 
+###### Example (re-execute the command waiting for a input): 
 `#adb shell pidof -s {pck_name} -#RetryForInput`
 
-###### param: 
+###### Sub-param: 
 `#adb logcat -#CloseWhen("beginning of crash")`
 
 > Use `[#` `]` for retrieving output of the sub-process
