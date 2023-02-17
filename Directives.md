@@ -20,7 +20,7 @@
 ###### Example (run build.wake with is own session variable): 
 `#build.wake -{mode}=debug`
 
-> (**.wake** set the current working directory along side the file)
+> (**.wake** set the current working directory to the file location)
 
 #### '#File(.exe/.bat/...)'
 > Run any executable or script
