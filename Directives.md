@@ -30,3 +30,9 @@ Copy a file or all folder files to a destination
 
 ###### Example: 
 `-#Copy obj/file.dll bin/`
+
+***
+
+### [Next section --> Dependecy-Essences](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
+
+***
