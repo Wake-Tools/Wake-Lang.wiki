@@ -38,6 +38,8 @@
 `#adb logcat -#CloseWhen("beginning of crash")`
 
 ***
+### Directives feedback:
+***
 
 > Use `[#` `]` for retrieving output of the sub-process
 
@@ -47,6 +49,14 @@
 ###### or (if adb is the active directive) 
 `logcat --pid=[# shell pidof -s {sPckName}]`
 
+***
+### Directives feedback input:
+***
+
+> Use `[<#` `]` for retrieving output of the sub-process
+
+###### Example: 
+`#ndk-stack -sym {abi} [<#adb logcat -b crash -v time -d ]`
 
 ***
 ### Build-in directives :
