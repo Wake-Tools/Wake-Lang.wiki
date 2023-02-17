@@ -35,7 +35,11 @@
 `#adb shell pidof -s {pck_name} -#RetryForInput`
 
 ###### Example with sub-param (close when receiving a specific input): 
-`#adb logcat -#CloseWhen("beginning of crash")`
+`#gdb app.exe -#Copy(out.exe prj/app.exe)`
+
+###### Ordering doesn't matter, however they are called in order, from left to right (before the main directive)
+
+`#gdb -#Copy(out.exe prj/app.exe) app.exe`
 
 ***
 ### Directives feedback:
