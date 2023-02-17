@@ -50,7 +50,7 @@
 `logcat --pid=[shell pidof -s {sPckName}]`
 
 ***
-### Directives feedback as input:
+### Directives feedback as input (Connect 2 application):
 ***
 
 > Use `[<#` `]` for retrieving output of the sub-process
