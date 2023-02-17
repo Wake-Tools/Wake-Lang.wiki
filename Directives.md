@@ -13,7 +13,7 @@ Use modules alias
 Run a subscript in the same memory session
 
 ###### Example (run script.w): 
-`#script.w
+`#script.w`
 
 #### `#`File(.wake)
 Launch a script in is own memory, so variable set within the script will not affect parent scripts
