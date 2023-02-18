@@ -125,6 +125,6 @@ Then with this simple comparison of the time, it will give the correct list of f
 ***
 ### Why no Clean command?
 ***
-Because deletion is a risky operation, and it's probably not the correct way to handle the problem _(maybe in an uncertain future)_
+Because deletion is a risky operation, and it's probably not the correct way to handle the problem
 
 If you really want to make sure of using a fresh compilation, then you can delete the object folder manually, or by another language script
