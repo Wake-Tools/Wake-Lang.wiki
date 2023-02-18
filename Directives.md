@@ -102,8 +102,6 @@ action list:
 ###### Example: 
 `#View[<adb logcat] -CloseOn "*beginning of crash*"`
 
-
-
-### [Next section --> Dependecy-Essences](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
+***
 
 ***
