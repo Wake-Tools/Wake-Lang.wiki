@@ -94,7 +94,7 @@ Copy a file or all folder files to a destination
 ***
 
 #### #View -action "string"
-Take action according to is stdin (string is wildcard enabled)
+Take action according to stdin (string is wildcard enabled)
 
 action list:
 * `CloseOn` Close View app if string match on input line
