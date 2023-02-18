@@ -71,9 +71,9 @@
 `#View[<adb logcat] -CloseOn "*beginning of crash*"`
 
 ***
-### Build-in directives :
+### Some directives come with wake (as separate executable file), here there are:
 ***
-> note that search path work on this order: current working directory, then wake directives
+> note that search path work on this order: current working directory, then wake directory
 
 #### #Copy 'Source' 'Destination'
 Copy a file or all folder files to a destination
