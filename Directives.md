@@ -93,6 +93,17 @@ Copy a file or all folder files to a destination
 
 ***
 
+#### #View -action "string"
+Take action according to is stdin (string is wildcard enabled)
+
+action list:
+* `CloseOn` Close View app if string match on input line
+
+###### Example: 
+`#View[<adb logcat] -CloseOn "*beginning of crash*"`
+
+
+
 ### [Next section --> Dependecy-Essences](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
 
 ***
