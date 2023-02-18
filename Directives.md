@@ -65,10 +65,14 @@
 
 ***
 
-> In input mode square bracket location doesn't matter
+> In input mode square bracket location doesn't matter, but it need to be after one directive. _*In case of multiple input to one directive, only the first one is considered_
 
 ###### Example: 
 `#View[<adb logcat] -CloseOn "*beginning of crash*"`
+
+###### Example (recursive): 
+`#View[<View[<adb logcat]] -CloseOn "*beginning of crash*"`
+
 
 ***
 ### Some directives come with wake (as separate executable file), here there are:
