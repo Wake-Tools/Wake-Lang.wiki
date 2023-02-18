@@ -2,6 +2,7 @@
 > Directives are program invocations, they start with the hash symbol (`#`)
 
 ***
+***
 ### Directives according to its extension:
 ***
 
@@ -26,6 +27,7 @@
 > Run any executable or script
 
 ***
+***
 ### Directives inside argument [Method call]:
 ***
 
@@ -39,6 +41,7 @@
 `#gdb -#Copy(out.exe prj/app.exe) app.exe`
 
 ***
+***
 ### Directives feedback [Retrieve the output]:
 ***
 
@@ -50,6 +53,7 @@
 ###### or (if adb is the active directive) 
 `logcat --pid=[# shell pidof -s {sPckName}]`
 
+***
 ***
 ### Directives feedback as input [Connect 2 apps]:
 ***
@@ -74,6 +78,7 @@
 `#View[<View[<adb logcat]] -CloseOn "*beginning of crash*"`
 
 
+***
 ***
 ### Some directives come with wake (as separate executable file), here there are:
 ***
