@@ -4,14 +4,14 @@
 
 ## Main Directive:
 
-The main directive is always on the beginning of a command
-
-###### Example (invoking gcc): 
-`#gcc -c main.c`
-
+The main directive is always on the beginning of a command using alias
 
 #### `#`ModuleAlias
 > Directive lookup is first by active modules alias, then if no alias found, it takes program executable from local files (based on working directoy)
+
+
+###### Example (invoking gcc): 
+`#gcc -c main.c`
 
 If no directive is specified, it'will take the last used main directive
 
