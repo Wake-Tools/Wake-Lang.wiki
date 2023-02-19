@@ -78,7 +78,7 @@
 ***
 # Wake directives
 
-Some directives come with wake (as separate executable file), here there are
+Some directives come with wake (as separate executable file), here they are
 
 > note that search path work on this order: current working directory, then wake directory
 ***
