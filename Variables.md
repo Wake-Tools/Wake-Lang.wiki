@@ -1,9 +1,10 @@
 ***
+> Variables representation is inside bracket `{` `}`. They are extracted on command execution. They can be recursive `{{var_from_var}}`
+
+***
 # Using Vars
 
 You can define and use variables inside commands or modules
-
-They are always inside bracket `{` `}` and can be recursive `{{var_from_var}}`
 
 Variables are **nodes**, using **JSON representation** : `{root.element[5].data}`
 
