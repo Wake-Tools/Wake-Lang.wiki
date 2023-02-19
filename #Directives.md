@@ -6,7 +6,7 @@
 
 
 #### `#`ModuleAlias
-> Directive lookup is by active module alias, if no alias found, it takes program executable from local files
+> Directive lookup is first by active module alias, then if no alias found, it takes program executable from local files (based on working directoy)
 
 #### `#`File(.w)
 > Run a subscript in the same memory session
