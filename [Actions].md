@@ -136,5 +136,5 @@ Because deletion is a risky operation, and it's probably not the correct way to 
 If you really want to make sure of using a fresh compilation, then you can delete the object folder manually, or by another language script
 
 ***
-### [Next section --> {Variables}](https://github.com/Wake-Tools/Wake-Lang/wiki/{Variables})
+### [Next section --> #Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/#Directives)
 ***
