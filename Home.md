@@ -1,11 +1,10 @@
-## Wake  -- Entity Modal Language
+## Wake  --Entity Modal Language
 
 * Entity modal
-* Use any backend module (ie toolchain)
-* Send several commands simultaneously
-* Expands multiple files / commands / variables
-* Module interpolation
-* Use directives
+* Parallelizable
+* Retro-Expandable
+* Modules Interpolation
+* Directives Methods
 
 ***
 
