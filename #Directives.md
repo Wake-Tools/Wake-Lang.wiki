@@ -22,7 +22,7 @@ The main directive is always on the beginning of a command (using alias)
 ###### Equivalent
 `#gcc >` `# -c main.c`
 
-## Directives and extension:
+## Directives and file extension:
 
 #### `#`File(.w)
 > Run a subscript in the same memory session
