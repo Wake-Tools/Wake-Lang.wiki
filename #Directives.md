@@ -6,7 +6,7 @@
 
 
 #### `#`ModuleAlias
-> when the directive has no extension, it takes the alias of executables according to active modules
+> Directive lookup is by active module alias, if no alias found, it takes program executable from local files
 
 #### `#`File(.w)
 > Run a subscript in the same memory session
