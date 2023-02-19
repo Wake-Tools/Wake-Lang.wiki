@@ -6,7 +6,7 @@
 
 The main detective is on the beginning of a command
 
-###### Example: 
+###### Example (invoking gcc): 
 `#gcc -c main.c`
 
 
