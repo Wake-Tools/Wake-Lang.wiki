@@ -26,7 +26,7 @@
 > Run any executable or script
 
 ***
-## Directives inside argument [Method call]:
+## Directives inside argument (Method call):
 
 
 > Use `-#` for inside argument execution followed by `(` `)` for it's own sub arguments
@@ -39,7 +39,7 @@
 `#gdb -#Copy(out.exe prj/app.exe) app.exe`
 
 ***
-## Directives feedback [Retrieve the output]:
+## Directives feedback [#Retrieve the output]:
 
 
 > Use `[#` `]` for retrieving output of the sub-process
@@ -51,7 +51,7 @@
 `logcat --pid=[# shell pidof -s {sPckName}]`
 
 ***
-## Directives feedback as input [Connect 2 apps]:
+## Directives feedback as input [<Connect 2 apps]:
 
 
 > Use `[<` `]` for retrieving output of the sub-process
