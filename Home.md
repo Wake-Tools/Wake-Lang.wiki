@@ -1,6 +1,6 @@
 ## Wake  -- Entity Modal Language
 
-* Based on entity modal structure
+* Entity modal
 * Use any backend module (ie toolchain)
 * Send several commands simultaneously
 * Expands multiple files / commands / variables
