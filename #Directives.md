@@ -13,14 +13,14 @@ The main directive is always on the beginning of a command
 #### `#`ModuleAlias
 > Directive lookup is first by active modules alias, then if no alias found, it takes program executable from local files (based on working directoy)
 
-If no directive is specified, it'will take the default directive according to the first activated module (per session)
+If no directive is specified, it'will take the last used directive
 
 ###### Example (gcc as default directive of the active module): 
+`#gcc >`
 `-c main.c`
 
 ###### equivalent
-
-`# -c main.c`
+`#gcc >` `# -c main.c`
 
 ## Directives and extension:
 
