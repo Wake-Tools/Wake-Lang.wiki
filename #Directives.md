@@ -13,7 +13,7 @@ The main directive is always on the beginning of a command
 #### `#`ModuleAlias
 > Directive lookup is first by active modules alias, then if no alias found, it takes program executable from local files (based on working directoy)
 
-If no directive is specified, it'will take the last used directive
+If no directive is specified, it'will take the last used main directive
 
 ###### Example (gcc as default): 
 `#gcc >`
