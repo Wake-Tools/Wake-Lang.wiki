@@ -2,11 +2,11 @@
 > Directives are program invocations, they start with the hash symbol (`#`)
 
 ***
-## Directives according to its extension:
+## Directives and extension:
 
 
 #### `#`ModuleAlias
-> Directive lookup is first by active module alias, then if no alias found, it takes program executable from local files (based on working directoy)
+> Directive lookup is first by active modules alias, then if no alias found, it takes program executable from local files (based on working directoy)
 
 #### `#`File(.w)
 > Run a subscript in the same memory session
