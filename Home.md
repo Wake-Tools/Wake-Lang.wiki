@@ -1,4 +1,4 @@
-## Wake - Entity Modal Language -
+## Wake  -- Entity Modal Language
 
 * Use any backend module (ie toolchain)
 * Send several commands simultaneously
