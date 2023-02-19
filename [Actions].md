@@ -1,5 +1,5 @@
 ***
-> Actions representation is by bracket `[` `]`. They are extracted on command execution.
+> Actions representation is by bracket `[` `]`. They perform actions on command execution.
 ***
 
 ## Dependecy Essences
