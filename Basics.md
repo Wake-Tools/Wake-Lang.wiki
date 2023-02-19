@@ -73,6 +73,6 @@ In addition, special identifier expanding multiple files
 
 ***
 
-### [Next section --> Dependecy-Essences](https://github.com/Wake-Tools/Wake-Lang/wiki/Dependecy-Essences)
+### [Next section --> Actions](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
 
 ***
