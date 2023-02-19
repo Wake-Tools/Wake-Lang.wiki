@@ -2,7 +2,7 @@
 Language :
 * [| Basics >](https://github.com/Wake-Tools/Wake-Lang/wiki/Basics)
 * [{Variables}](https://github.com/Wake-Tools/Wake-Lang/wiki/{Variables})
-* [[Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Action])
+* [[Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
 * [#Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Directives)
 
 ***
