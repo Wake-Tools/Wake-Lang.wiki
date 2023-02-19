@@ -7,7 +7,7 @@
 The main directive is always on the beginning of a command (using alias)
 
 #### `#`ModuleAlias
-> Directive lookup is first by all active modules alias, then if no alias found, it takes program executable from local files (based on working directoy)
+> Directive lookup is by all active modules alias, if no alias found, it takes program executable from local files (based on working directoy)
 
 
 ###### Example (invoking gcc): 
