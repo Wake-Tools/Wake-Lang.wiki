@@ -10,4 +10,4 @@ Design:
 * [Entity Modal](https://github.com/Wake-Tools/Wake-Lang/wiki/Entity-Modal)
 ***
 
-[[rc/wk_small.png]]
+[[rc/wk_language_50.png]]
