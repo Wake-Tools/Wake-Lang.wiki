@@ -46,7 +46,7 @@ The main directive is always on the beginning of a command (using alias)
 
 > Use `-#` for inside argument execution followed by `(` `)` for it's own sub arguments
 
-###### Example with sub-param (close when receiving a specific input): 
+###### Example with sub-param 
 `#gdb app.exe -#Copy(out.exe prj/app.exe)`
 
 ###### Ordering doesn't matter, however they are called in order, from left to right (before the main directive)
