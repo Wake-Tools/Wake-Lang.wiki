@@ -2,7 +2,7 @@
 
 * Entity modal
 * Parallelizable
-* Retro-Expandable
+* Self-Expandable
 * Modules Interpolation
 * Directives Methods
 
