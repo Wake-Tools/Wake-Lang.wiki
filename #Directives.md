@@ -15,7 +15,7 @@ The main directive is always on the beginning of a command
 
 If no directive is specified, it'will take the last used directive
 
-###### Example (gcc as default directive of the active module): 
+###### Example (gcc as default): 
 `#gcc >`
 `-c main.c`
 
