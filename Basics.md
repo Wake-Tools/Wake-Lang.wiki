@@ -73,6 +73,6 @@ In addition, special identifier expanding multiple files
 
 ***
 
-### [Next section --> Actions](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
+### [Next section --> [Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
 
 ***
