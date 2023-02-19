@@ -1,4 +1,4 @@
-## Wake  --Entity Modal Language
+## Wake --Language
 
 * Entity modal
 * Parallelizable
