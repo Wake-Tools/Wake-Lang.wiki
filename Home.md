@@ -4,9 +4,8 @@
 * Use any backend module (ie toolchain)
 * Send several commands simultaneously
 * Expands multiple files / commands / variables
-* Load module JSON config
+* Module interpolation
 * Use directives
-* Transparent module interchangeability
 
 ***
 
