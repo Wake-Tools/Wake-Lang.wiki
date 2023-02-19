@@ -13,7 +13,7 @@ The main directive is always on the beginning of a command (using alias)
 ###### Example (invoking gcc): 
 `#gcc -c main.c`
 
-If no directive is specified, it'will take the last used main directive
+> If no directive is specified, it'will take the last used main directive
 
 ###### Equivalent (gcc as default): 
 `#gcc >`
