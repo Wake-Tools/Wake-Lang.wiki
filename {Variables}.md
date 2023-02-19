@@ -1,5 +1,5 @@
 ***
-> Variables representation is inside bracket `{` `}`. They are extracted on command execution.
+> Variables are represented by bracket `{` `}`. They are extracted on command execution.
 
 ***
 # Using Vars
