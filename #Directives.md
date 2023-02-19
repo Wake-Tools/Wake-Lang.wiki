@@ -1,12 +1,19 @@
 ***
 > Directives are program invocations, they start with the hash symbol (`#`)
-
 ***
-## Directives and extension:
+
+## Main Directive:
+
+The main detective is on the beginning of a command
+
+###### Example: 
+`#gcc -c main.c`
 
 
 #### `#`ModuleAlias
 > Directive lookup is first by active modules alias, then if no alias found, it takes program executable from local files (based on working directoy)
+
+## Directives and extension:
 
 #### `#`File(.w)
 > Run a subscript in the same memory session
