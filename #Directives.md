@@ -4,7 +4,7 @@
 
 ## Main Directive:
 
-The main detective is on the beginning of a command
+The main directive is always on the beginning of a command
 
 ###### Example (invoking gcc): 
 `#gcc -c main.c`
