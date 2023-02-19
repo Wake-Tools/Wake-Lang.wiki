@@ -15,11 +15,11 @@ The main directive is always on the beginning of a command (using alias)
 
 If no directive is specified, it'will take the last used main directive
 
-###### Example (gcc as default): 
+###### Equivalent (gcc as default): 
 `#gcc >`
 `-c main.c`
 
-###### equivalent
+###### Equivalent
 `#gcc >` `# -c main.c`
 
 ## Directives and extension:
