@@ -1,8 +1,8 @@
 ## [*Wake Language Specification*](https://github.com/Wake-Tools/Wake-Lang/wiki/)
 Language :
 * [| Basics >](https://github.com/Wake-Tools/Wake-Lang/wiki/Basics)
-* [[Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Action])
 * [{Variables}](https://github.com/Wake-Tools/Wake-Lang/wiki/{Variables})
+* [[Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Action])
 * [#Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/#Directives)
 
 ***
