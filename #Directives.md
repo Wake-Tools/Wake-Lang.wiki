@@ -4,7 +4,7 @@
 
 ## Main Directive:
 
-The main directive is always on the beginning of a command using alias
+The main directive is always on the beginning of a command (using alias)
 
 #### `#`ModuleAlias
 > Directive lookup is first by active modules alias, then if no alias found, it takes program executable from local files (based on working directoy)
