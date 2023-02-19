@@ -6,5 +6,5 @@ Language :
 * [Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/Directives)
 
 ***
-Structure:
+Desing:
 * [Entity Modal](https://github.com/Wake-Tools/Wake-Lang/wiki/Entity-Modal)
