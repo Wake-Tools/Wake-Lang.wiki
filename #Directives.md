@@ -21,7 +21,7 @@ The main directive is always on the beginning of a command (using alias)
 ###### Equivalent
 `#gcc >` `# -c main.c`
 
-## Directives and file extension:
+## Directives and file extension
 
 #### `#`File(.w)
 > Run a subscript in the same memory session
@@ -41,7 +41,7 @@ The main directive is always on the beginning of a command (using alias)
 > Run any executable or script
 
 ***
-## Directives inside argument (Method call):
+## Directives inside argument (Method call)
 
 
 > Use `-#` for inside argument execution followed by `(` `)` for it's own sub arguments
@@ -54,7 +54,7 @@ The main directive is always on the beginning of a command (using alias)
 `#gdb -#Copy(out.exe prj/app.exe) app.exe`
 
 ***
-## Directives feedback [#Retrieve the output]:
+## Directives feedback [#Retrieve the output]
 
 
 > Use `[#` `]` for retrieving output of the sub-process
@@ -66,7 +66,7 @@ The main directive is always on the beginning of a command (using alias)
 `logcat --pid=[# shell pidof -s {sPckName}]`
 
 ***
-## Directives feedback as input [<Connect 2 apps]:
+## Directives feedback as input [<Connect apps]
 
 
 > Use `[<` `]` for retrieving output of the sub-process
