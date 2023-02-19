@@ -1,4 +1,4 @@
-## Wake, a command line language
+## Wake, entity modal language
 
 * Use any backend module (ie toolchain)
 * Send several commands simultaneously
