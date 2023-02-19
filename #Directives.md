@@ -9,11 +9,10 @@ The main directive is always on the beginning of a command (using alias)
 #### `#`ModuleAlias
 > Directive lookup is by all active modules alias, if no alias found, it takes program executable from local files (based on working directoy)
 
+> If no directive specified, last used main directive is taken
 
 ###### Example (invoking gcc): 
 `#gcc -c main.c`
-
-> If no directive is specified, it'will take the last used main directive
 
 ###### Equivalent (gcc as default): 
 `#gcc >`
