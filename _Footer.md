@@ -6,6 +6,10 @@ Language :
 * [#Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Directives)
 
 ***
+
+* [Process Chain](https://github.com/Wake-Tools/Wake-Lang/wiki/Process-Chain)
+
+***
 Design:
 * [Entity Modal](https://github.com/Wake-Tools/Wake-Lang/wiki/Entity-Modal)
 ***
