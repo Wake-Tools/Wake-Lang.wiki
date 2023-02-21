@@ -18,7 +18,7 @@ OUT2 -- link--> APP
 ***
 
 
-`||` : Allows you to send commands simultaneously
+`||` : Allows you to send commands simultaneously _(in parallel)_
 
 `>`: To make sequences, when it's necessary to wait for completion
 
