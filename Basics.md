@@ -18,15 +18,15 @@ OUT2 -- link--> APP
 ***
 
 
-`|` : Allows you to send commands simultaneously
+`||` : Allows you to send commands simultaneously
 
 `>`: To make sequences, when it's necessary to wait for completion
 
-Then we can do something like **"build `|` build `>` Link"**
+Then we can do something like **"build `||` build `>` Link"**
 
 ###### Example _(C++ compilation)_:
 
- **-c Src1.cpp -o Src1.o `|` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
+ **-c Src1.cpp -o Src1.o `||` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
 
 ***
 ### Expanding Commands
