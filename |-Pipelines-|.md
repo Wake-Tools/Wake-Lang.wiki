@@ -44,7 +44,7 @@ Wake use Tag for **Stream Synchronicity** instead of **Redirection** to guarante
 
 Each line stream contain tags which specifies categories, so next chained process can perform actions according to tag
 
-###### Examples of tag (inside `[` `]`) of stdout
+###### Stdout tags (inside `[` `]`) 
 
 ```
 [Data]  `input line`
