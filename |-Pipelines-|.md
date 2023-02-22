@@ -23,10 +23,7 @@ cat file | grep filter | app
 
 ## T pipe `-|`
 
-> Duplicate stdout to 2 branch pipe
-
-###### Example 
-
+###### Duplicate stdout to 2 branch pipe
 ```
 app file -| console
          -| error_manager
