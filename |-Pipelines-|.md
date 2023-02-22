@@ -25,17 +25,17 @@ cat file | filter | console
 
 ###### Duplicate stdout to 2 branch pipe
 ```
-cat file -| console
-         -| error_manager
+gcc -c file -| console
+            -| error_manager
 ```
 
 ###### Each level of sub-pipe take an extra `-`
 
 ```
-cat file -| console
-         -| filter --| action
-                   --| error_manager
-         -| GUI
+gcc -c file -| console
+            -| filter --| action
+                      --| error_manager
+            -| GUI
 ```
 
 ## Tag
