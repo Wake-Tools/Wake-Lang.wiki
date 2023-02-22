@@ -72,7 +72,7 @@ Copy a file or all folder files to a destination
 
 ***
 
-#### #iew -action "string"
+#### view -action "string"
 Take action according to stdin (string is wildcard enabled)
 
 action list:
