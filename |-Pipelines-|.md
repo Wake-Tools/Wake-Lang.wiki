@@ -1,5 +1,7 @@
 Wake use the Pipes and Filters unix style.
 
+## Pipe `|`
+
 > command1 `|` command2 `|` command3
 
 This usually connect std to stdout, so we create a pipeline
