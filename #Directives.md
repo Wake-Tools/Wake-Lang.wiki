@@ -12,14 +12,14 @@ The main directive is always on the beginning of a command (using alias)
 > If no directive specified, last used main directive is taken
 
 ###### Example (invoking gcc): 
-`#gcc -c main.c`
+`gcc -c main.c`
 
 ###### Equivalent (gcc as default): 
-`#gcc >`
+`#cc >`
 `-c main.c`
 
 ###### Equivalent
-`#gcc >` `# -c main.c`
+`gcc >` `# -c main.c`
 
 ## Directives and file extension
 
@@ -47,23 +47,20 @@ The main directive is always on the beginning of a command (using alias)
 > Use `-#` for inside argument execution followed by `(` `)` for it's own sub arguments
 
 ###### Example with sub-param 
-`#gdb app.exe -#Copy(out.exe prj/app.exe)`
+`gdb app.exe -Copy(out.exe prj/app.exe)`
 
 ###### Ordering doesn't matter, however they are called in order, from left to right (before the main directive)
 
-`#gdb -#Copy(out.exe prj/app.exe) app.exe`
+`gdb -Copy(out.exe prj/app.exe) app.exe`
 
 ***
 ## Directives feedback [#Retrieve the output]
 
 
-> Use `[#` `]` for retrieving output of the sub-process
+> Use `[` `]` for retrieving output of the sub-process
 
 ###### Example: 
-`#adb logcat --pid=[#adb shell pidof -s {sPckName}]`
-
-###### or (if adb is the active directive) 
-`logcat --pid=[# shell pidof -s {sPckName}]`
+`#adb logcat --pid=[adb shell pidof -s {sPckName}]`
 
 ***
 ## Directives feedback as input [<Connect apps]
@@ -72,7 +69,7 @@ The main directive is always on the beginning of a command (using alias)
 > Use `[<` `]` for retrieving output of the sub-process
 
 ###### Example: 
-`#ndk-stack -sym {abi} [<adb logcat]`
+`ndk-stack -sym {abi} [<adb logcat]`
 
 ###### In input mode square bracket location doesn't matter, but it need to be after one directive. _*In case of multiple input to one directive, only the first one is considered_
 
@@ -95,13 +92,13 @@ Some directives come with wake (as separate executable file)
 Copy a file or all folder files to a destination
 
 ###### Example: 
-`#Copy lib/file.dll bin/`
+`Copy lib/file.dll bin/`
 
 ###### or: 
-`#Copy lib/file.dll bin/new_name.dll`
+`Copy lib/file.dll bin/new_name.dll`
 
 ###### or: 
-`#Copy "folder to copy/" bin/`
+`Copy "folder to copy/" bin/`
 
 ***
 
@@ -112,7 +109,7 @@ action list:
 * `CloseOn` Close Viewed app if string match on input line
 
 ###### Example: 
-`#View[<adb logcat] -CloseOn "*beginning of crash*"`
+`View[<adb logcat] -CloseOn "*beginning of crash*"`
 
 ***
 
