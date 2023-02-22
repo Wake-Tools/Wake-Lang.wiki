@@ -72,10 +72,10 @@ PIPE-- "[Error]" --> none
 
 ##### Example of output
 ```
-[P]:file_1 completed
-[P]:file_2 completed
-[W]:file_3 ignored
-[E]:file_4 wrong format
+[P]: file_1 completed
+[P]: file_2 completed
+[W]: file_3 ignored
+[E]: file_4 wrong format
 ```
 
 ## Process filter with tag
