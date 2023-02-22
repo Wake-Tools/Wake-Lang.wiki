@@ -71,8 +71,7 @@ In addition, special identifier expanding multiple files
 
  **gcc -c src/& -o obj/~.o `>` gcc -o App.exe obj/$**
 
+
 ***
-
 ### [Next section --> | Pipelines |](https://github.com/Wake-Tools/Wake-Lang/wiki/|-Pipelines-|)
-
 ***
