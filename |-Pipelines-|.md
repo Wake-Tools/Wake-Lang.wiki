@@ -40,7 +40,7 @@ cat file -| console
 
 ## Tag
 
-Wake use Tag for **Stream Synchronicity** instead of **Redirection** to guaranteed consistent output (as for unix `2>1`)
+Wake use Tag for **Stream Synchronicity** instead of **Stream Redirection** to guaranteed consistent output (as for unix `2>1`)
 
 Each line stream contain tags which specifies categories, so next chained process can perform actions according to tag
 
