@@ -34,9 +34,6 @@
 ***
 ## Method call
 
-
-> Use `-#` for inside argument execution followed by `(` `)` for it's own sub arguments
-
 ###### Example with sub-param 
 `gdb app.exe -Copy(out.exe prj/app.exe)`
 
