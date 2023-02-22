@@ -15,7 +15,7 @@ The main directive is always on the beginning of a command (using alias)
 `gcc -c main.c`
 
 ###### Equivalent (gcc as default): 
-`#cc >`
+`gcc >`
 `-c main.c`
 
 ###### Equivalent
