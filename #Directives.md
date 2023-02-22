@@ -58,28 +58,28 @@ Some directives come with wake (as separate executable file)
 > note that search path work on this order: current working directory, then wake directory
 ***
 
-#### #Copy 'Source' 'Destination'
+#### Copy 'Source' 'Destination'
 Copy a file or all folder files to a destination
 
 ###### Example: 
-`Copy lib/file.dll bin/`
+`copy  lib/file.dll bin/`
 
 ###### or: 
-`Copy lib/file.dll bin/new_name.dll`
+`copy  lib/file.dll bin/new_name.dll`
 
 ###### or: 
-`Copy "folder to copy/" bin/`
+`copy "folder to copy/" bin/`
 
 ***
 
-#### #View -action "string"
+#### #iew -action "string"
 Take action according to stdin (string is wildcard enabled)
 
 action list:
 * `CloseOn` Close Viewed app if string match on input line
 
 ###### Example: 
-`View[<adb logcat] -CloseOn "*beginning of crash*"`
+`view[<adb logcat] -CloseOn "*beginning of crash*"`
 
 ***
 
