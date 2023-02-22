@@ -25,17 +25,17 @@ cat file | filter | console
 
 ###### Duplicate stdout to 2 branch pipe
 ```
-gcc -c file -| console
-            -| error_manager
+cat file -| console
+         -| error_manager
 ```
 
 ###### Each level of sub-pipe take an extra `-`
 
 ```
-gcc -c file -| console
-            -| filter --| action
-                      --| error_manager
-            -| GUI
+cat file -| console
+         -| filter --| action
+                   --| error_manager
+         -| GUI
 ```
 
 ## Tag
@@ -57,5 +57,5 @@ Each line stream contain tags which specifies categories, so next chained proces
 
 > (output warnings and error)
 ```
-gcc[Warn|Error] -c file
+wake[Warn|Error] -c file
 ```
