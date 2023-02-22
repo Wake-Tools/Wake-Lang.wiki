@@ -42,6 +42,12 @@ cat file -| console
 
 Wake use Tag for **Stream Synchronicity** instead of **Redirection** to guaranteed consistent output (as for unix `2>1`)
 
+Each line stream in the stdout contain a tag which specific is categories
 
+###### Exemples of tag inside `[` `]`
 
+`[Data]` `input line`
+`[Pass]` `input line`
+`[Error]` `input line`
+`[Warning]` `input line`
 
