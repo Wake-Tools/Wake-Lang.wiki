@@ -42,9 +42,9 @@ cat file -| console
 
 Wake use Tag for **Stream Synchronicity** instead of **Redirection** to guaranteed consistent output (as for unix `2>1`)
 
-Each line stream in the stdout contain a tag which specific categories, so next chained process can perform actions according to tag
+Each line stream contain tags which specifies categories, so next chained process can perform actions according to tag
 
-###### Exemples of tag inside `[` `]`
+###### Examples of tag (inside `[` `]`)
 
 ```
 [Data]  `input line`
