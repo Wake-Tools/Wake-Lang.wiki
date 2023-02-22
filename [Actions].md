@@ -20,7 +20,7 @@ Despite how intuitive it's is, we face some problems, that is not so easy to res
 
 ##### First compilation, a new object file is created `Fl.o`
 
-> **-c src/Fl.c -o obj/Fl.o**
+> **gcc -c src/Fl.c -o obj/Fl.o**
 
 ```mermaid
 flowchart LR
@@ -33,7 +33,7 @@ flowchart LR
 
 ***
 ##### Othewise, if `Fl.o` already exist:
-> **-c src/Fl.c -o obj/Fl.o**
+> **gcc -c src/Fl.c -o obj/Fl.o**
 
 ```mermaid
 flowchart LR
