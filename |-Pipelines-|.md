@@ -17,3 +17,13 @@ FILTER-- pipe --> ACTION
 
 `cat file | grep filter | app`
 
+T pipe -|
+
+> Duplicate stdout to 2 branch pipe
+
+```
+cat file -| app
+         -| error_manager
+```
+
+
