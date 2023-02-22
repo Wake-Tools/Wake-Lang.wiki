@@ -6,7 +6,7 @@
 
 The main directive is always on the beginning of a command (using alias)
 
-#### `#`ModuleAlias
+#### `#`Alias Expending commands
 > Directive lookup is by all active modules alias, if no alias found, it takes program executable from local files (based on working directoy)
 
 > If no directive specified, last used main directive is taken
@@ -41,7 +41,7 @@ The main directive is always on the beginning of a command (using alias)
 > Run any executable or script
 
 ***
-## Directives inside argument (Method call)
+## Method call
 
 
 > Use `-#` for inside argument execution followed by `(` `)` for it's own sub arguments
