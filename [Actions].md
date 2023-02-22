@@ -129,11 +129,14 @@ When a .wake file is launch, it create a new session with is start build time
 Then with this simple comparison of the time, it will give the correct list of files to link
 
 ***
-### Why no Clean command?
+## Feedback [Retrieve the output]
 ***
-Because deletion is a risky operation, and it's probably not the correct way to handle the problem
+> Use `[` `]` for retrieving output of the sub-process ... or `[<`?
 
-If you really want to make sure of using a fresh compilation, then you can delete the object folder manually, or by another language script
+###### Example: 
+`adb logcat --pid=[adb shell pidof -s {sPckName}]`
+
+***
 
 ***
 ### [Next section --> #Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Directives)
