@@ -38,3 +38,15 @@ cat file -| console
          -| GUI
 ```
 
+## Pipe redirection 
+
+There no pipe redirection as the unix style.
+
+Synchronicity is a key element for Wake, and with 2 separate stream, output is divergent
+
+> Consider: for every command, stderr is redirected to stdout (as for unix `2>1`). 
+
+Wake use Tag instead of complex redirected stream, as a result of more intuitive expressions
+
+## Tag
+
