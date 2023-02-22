@@ -32,16 +32,6 @@
 > Run any executable or script
 
 ***
-## Method call
-
-###### Example with sub-param 
-`gdb app.exe -Copy(out.exe prj/app.exe)`
-
-###### Ordering doesn't matter, however they are called in order, from left to right (before the main directive)
-
-`gdb -Copy(out.exe prj/app.exe) app.exe`
-
-***
 ## Feedback [Retrieve the output]
 
 > Use `[` `]` for retrieving output of the sub-process ... or `[<`?
