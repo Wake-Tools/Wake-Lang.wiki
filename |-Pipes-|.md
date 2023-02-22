@@ -4,7 +4,16 @@ Wake use the Pipes and Filters unix style.
 
 This usually connect std to stdout, so we create a pipeline
 
+```mermaid
+flowchart LR
+    SOURCE[Source]
+    FILTER[Filter] 
+    ACTION[Action]
+SOURCE-- pipe --> FILTER
+FILTER-- pipe --> ACTION
+```
+
 ###### Example filter file content, before sending output to app:
 
-cat file | grep filter | app
+`cat file | grep filter | app`
 
