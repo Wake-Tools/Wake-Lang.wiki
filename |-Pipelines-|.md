@@ -26,8 +26,15 @@ FILTER-- pipe --> ACTION
 ###### Example 
 
 ```
-cat file -| app
+app file -| console
          -| error_manager
 ```
 
+
+```
+app file -| console
+         -| filter --| action
+                   --| error_manager
+         -| GUI
+```
 
