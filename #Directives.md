@@ -72,14 +72,14 @@ Copy a file or all folder files to a destination
 
 ***
 
-#### view -action "string"
+#### scan "string" -action 
 Take action according to stdin (string is wildcard enabled)
 
 action list:
 * `CloseOn` Close Viewed app if string match on input line
 
 ###### Example: 
-`adb logcat | view -CloseOn "*beginning of crash*"`
+`adb logcat | scan "*beginning of crash*"` -close
 
 ***
 
