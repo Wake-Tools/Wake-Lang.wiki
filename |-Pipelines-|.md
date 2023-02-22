@@ -60,6 +60,17 @@ Each line stream contain tags which specifies categories, so next chained proces
 
 ###### Stdout tags (inside `[` `]`) 
 
+
+```mermaid
+flowchart LR
+    PIPE[stdout]
+PIPE-- "[Data]" --> 01010
+PIPE-- "[Pass]" --> sucess
+PIPE-- "[Warn]" --> syntax
+PIPE-- "[Error]" --> none
+```
+
+
 ```
 [Data]  `input line`
 [Pass]  `input line`
