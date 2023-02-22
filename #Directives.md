@@ -54,7 +54,7 @@ The main directive is always on the beginning of a command (using alias)
 `gdb -Copy(out.exe prj/app.exe) app.exe`
 
 ***
-## Feedback [#Retrieve the output]
+## Feedback [Retrieve the output]
 
 > Use `[` `]` for retrieving output of the sub-process
 
