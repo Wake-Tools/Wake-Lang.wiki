@@ -54,5 +54,6 @@ Each line stream contain tags which specifies categories, so next chained proces
 ```
 
 ## Process fiter with tag (output warnings and error)
-
+```
 gcc[Warn|Error] -c file
+```
