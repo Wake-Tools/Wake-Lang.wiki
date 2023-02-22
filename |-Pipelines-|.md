@@ -38,10 +38,10 @@ cat file -| console
          -| GUI
 ```
 
-## Stream Synchronicity
-
-Wake use Tag instead of stream redirection to guaranteed consistent output (as for unix `2>1`)
-
 ## Tag
+
+Wake use Tag for **Stream Synchronicity** instead of **Redirection** to guaranteed consistent output (as for unix `2>1`)
+
+
 
 
