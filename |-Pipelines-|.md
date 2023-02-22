@@ -18,7 +18,7 @@ FILTER-- pipe --> ACTION
 ###### Example filter file content, before sending output to app:
 
 ```
-cat file | grep filter | app
+cat file | grep filter | ...
 ```
 
 ## T pipe `-|`
