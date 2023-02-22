@@ -17,9 +17,11 @@ FILTER-- pipe --> ACTION
 
 `cat file | grep filter | app`
 
-T pipe -|
+## T pipe `-|`
 
 > Duplicate stdout to 2 branch pipe
+
+###### Example 
 
 ```
 cat file -| app
