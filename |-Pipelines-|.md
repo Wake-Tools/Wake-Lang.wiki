@@ -15,10 +15,10 @@ SOURCE-- pipe --> FILTER
 FILTER-- pipe --> ACTION
 ```
 
-###### Example filter file content, before sending output to app:
+###### Example filter file content, before sending output to console:
 
 ```
-cat file | grep filter | ...
+cat file | grep filter | console
 ```
 
 ## T pipe `-|`
