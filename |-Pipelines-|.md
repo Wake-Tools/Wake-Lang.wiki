@@ -72,8 +72,8 @@ PIPE-- "[Error]" --> none
 
 ##### Example of output
 ```
-[P]:file_1 complete
-[P]:file_2 complete
+[P]:file_1 completed
+[P]:file_2 completed
 [W]:file_3 ignored
 [E]:file_4 wrong format
 ```
