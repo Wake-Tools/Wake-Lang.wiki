@@ -18,7 +18,7 @@ FILTER-- pipe --> ACTION
 ###### Example filter file content, before sending output to console:
 
 ```
-cat file | grep filter | console
+cat file | filter | console
 ```
 
 ## T pipe `-|`
