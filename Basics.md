@@ -26,7 +26,7 @@ Then we can do something like **"build `||` build `>` Link"**
 
 ###### Example _(C++ compilation)_:
 
- **-c Src1.cpp -o Src1.o `||` -c Src2.cpp -o Src2.o `>` -o App.exe Src1.o Src2.o**
+ **gcc -c Src1.cpp -o Src1.o `||` gcc -c Src2.cpp -o Src2.o `>` gcc -o App.exe Src1.o Src2.o**
 
 ***
 ### Expanding Commands
@@ -40,11 +40,11 @@ In addition, special identifier expanding multiple files
 
 ###### Example _(compile multiple files)_:
 
- **-c  `&`.cpp -o `~`.o**
+ **gcc -c  `&`.cpp -o `~`.o**
 
 ###### Expand to:
 
-**-c Src1.cpp -o Src1.o `||` -c Src2.cpp -o Src2.o**
+**gcc -c Src1.cpp -o Src1.o `||` gcc -c Src2.cpp -o Src2.o**
 
 ***
 ### Expanding files
@@ -53,11 +53,11 @@ In addition, special identifier expanding multiple files
 
 ###### Example _(linking)_:
 
-**-o App.exe `$`.o**
+**gcc -o App.exe `$`.o**
 
 ###### Expand to:
 
-**-o App.exe Src1.o Src2.o**
+**gcc -o App.exe Src1.o Src2.o**
 
 ***
 ### Examples
@@ -65,11 +65,11 @@ In addition, special identifier expanding multiple files
 
 ###### Full application build
 
- **-c &.cpp -o ~.o `>` -o App.exe $.o**
+ **gcc -c &.cpp -o ~.o `>` gcc -o App.exe $.o**
 
 ###### By folder
 
- **-c src/& -o obj/~.o `>` -o App.exe obj/$**
+ **gcc -c src/& -o obj/~.o `>` gcc -o App.exe obj/$**
 
 ***
 
