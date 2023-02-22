@@ -51,11 +51,11 @@ flowchart LR
 
 ###### Example _(File modification analyses)_:
 
-> **-c src/Fl.c -o `[`obj/Fl.o`]`**
+> **gcc -c src/Fl.c -o `[`obj/Fl.o`]`**
 
 ###### or
 
-> **-c src/& -o `[`obj/~.o`]`**
+> **gcc -c src/& -o `[`obj/~.o`]`**
 
 ###### This will create a `.temp` file along side the generated file, _(file extension is determined by the module toolchain)_
 
@@ -76,7 +76,7 @@ but this not solve compilation time we can save, if a proper detection was made
 ***
 ##### Detect dependency
 
-> **-c src/Fl.c -o `[`obj/Fl.o`]`**
+> **gcc -c src/Fl.c -o `[`obj/Fl.o`]`**
 
 ```mermaid
 flowchart LR
@@ -105,7 +105,7 @@ So the command remain the same _(wake will manage if command executed or not)_
 ### Extra unwanted files
 ***
 ###### Considering linkage command :
-**-o App.exe obj/`$`**
+**gcc -o App.exe obj/`$`**
 
 > Remainder: `$` will expand all file in all folder & sub-folder in the same command _(e.i. `-o App.exe obj/Fl.o`)_
 
@@ -116,7 +116,7 @@ During development we add/remove sources files. Then in our object folder someti
 ***
 
 When a file is build in a verification way:
-> **-c src/Fl.c -o `[`obj/Fl.o`]`**   
+> **gcc -c src/Fl.c -o `[`obj/Fl.o`]`**   
 
 It will create a `Fl_o.temp` with posix time information of the moment of is execution or is non-execution (in case of skipping)
 
@@ -124,7 +124,7 @@ When a .wake file is launch, it create a new session with is start build time
 
 ###### Solution is by explicitly specifying as verification file
 
-**-o App.exe [obj/`$`]**
+**gcc -o App.exe [obj/`$`]**
 
 Then with this simple comparison of the time, it will give the correct list of files to link
 
