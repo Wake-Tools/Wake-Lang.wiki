@@ -4,7 +4,7 @@ Wake can make Pipes and Filters (unix style)
 
 > command1 `|` command2 `|` command3
 
-This usually connect std to stdout, so we create a pipeline
+This usually connect stdout to stdin, so we create a pipeline
 
 ```mermaid
 flowchart LR
