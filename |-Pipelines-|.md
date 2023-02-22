@@ -46,8 +46,9 @@ Each line stream in the stdout contain a tag which specific is categories
 
 ###### Exemples of tag inside `[` `]`
 
-`[Data]` `input line`
-`[Pass]` `input line`
-`[Error]` `input line`
-`[Warning]` `input line`
-
+```
+[Data]  `input line`
+[Pass]  `input line`
+[Error] `input line`
+[Warn]  `input line`
+```
