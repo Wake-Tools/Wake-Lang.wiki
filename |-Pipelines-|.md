@@ -30,6 +30,7 @@ app file -| console
          -| error_manager
 ```
 
+###### Each level of sub-pipe take an extra `-`
 
 ```
 app file -| console
