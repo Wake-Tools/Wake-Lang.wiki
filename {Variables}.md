@@ -9,11 +9,11 @@ They can be recursive `{{var_from_var}}`
 
 Variables are **nodes**, using **JSON representation** : `{root.element[5].data}`
 
-Some build-in vars are accessible under `wk` node, like `{wk.platform}`
+Some build-in vars are accessible under `wk` node, like `{wk.target}`
 
 
 ###### Example reading var: 
-`-c src/& -o obj/{wk.platform}/~`
+`-c src/& -o obj/{wk.target}/~`
 
 > Prevents object collision by creating specific folders, (depend on active module)
 
@@ -56,12 +56,13 @@ Active/Get Modules
 
 ***
 #### {wk.platform}
-Get/Set the target Plateform name 
-> _Windows / Linux / Web_Emsc / Android / IOS / ..._
-* _Using the above example, the module WebRT set the {wk.platform} to "Web_Emsc"_
+Get the current wake build Plateform name 
+> _Windows / Linux ..._
 
-###### Example: 
-`-c src/& -o obj/{wk.platform}/~`
+###### Example (get transparent multi-toolchain depending on platform): 
+`#Use wk.module.github[wkToolchain/LibRT_{wk.Platform}] `
+
+> get toolchain (`LibRT_Windows` / `LibRT_Linux`) transparently
 
 ***
 #### {wk.opt}
