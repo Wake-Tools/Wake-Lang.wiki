@@ -74,20 +74,13 @@ The main directive is always on the beginning of a command (using alias)
 ###### Example: 
 `#ndk-stack -sym {abi} [<adb logcat]`
 
-###### or (if adb is the active directive) 
-
-`#ndk-stack -sym {abi} [< logcat]`
-
-***
-
-> In input mode square bracket location doesn't matter, but it need to be after one directive. _*In case of multiple input to one directive, only the first one is considered_
+###### In input mode square bracket location doesn't matter, but it need to be after one directive. _*In case of multiple input to one directive, only the first one is considered_
 
 ###### Example: 
 `#View[<adb logcat] -CloseOn "*beginning of crash*"`
 
 ###### Example (recursive): 
 `#View[<View[<adb logcat]] -CloseOn "*beginning of crash*"`
-
 
 ***
 ***
