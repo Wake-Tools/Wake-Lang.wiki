@@ -23,6 +23,20 @@ cat file | filter | console
 
 ## T pipe `-|`
 
+
+```mermaid
+flowchart LR
+    SOURCE[Source]
+    FORK([fork])
+    FILTER[Filter] 
+    ACTION[Action]
+    ACTION2[Action]
+SOURCE-- pipe --> FORK
+FORK-- pipe --> FILTER
+FILTER-- pipe --> ACTION
+FORK-- pipe --> ACTION2
+```
+
 ###### Duplicate stdout to 2 branch pipe
 ```
 cat file -| console
