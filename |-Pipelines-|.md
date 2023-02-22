@@ -70,12 +70,12 @@ PIPE-- "[Warn]" --> syntax
 PIPE-- "[Error]" --> none
 ```
 
-
+##### Example of output
 ```
-[Data]  `input line`
-[Pass]  `input line`
-[Error] `input line`
-[Warn]  `input line`
+[P]:file_1 complete
+[P]:file_2 complete
+[W]:file_3 ignored
+[E]:file_4 wrong format
 ```
 
 ## Process filter with tag
