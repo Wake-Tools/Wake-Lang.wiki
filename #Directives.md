@@ -63,24 +63,7 @@ The main directive is always on the beginning of a command (using alias)
 `#adb logcat --pid=[adb shell pidof -s {sPckName}]`
 
 ***
-## Directives feedback as input [<Connect apps]
 
-
-> Use `[<` `]` for retrieving output of the sub-process
-
-###### Example: 
-`ndk-stack -sym {abi} [<adb logcat]`
-
-###### In input mode square bracket location doesn't matter, but it need to be after one directive. _*In case of multiple input to one directive, only the first one is considered_
-
-###### Example: 
-`#View[<adb logcat] -CloseOn "*beginning of crash*"`
-
-###### Example (recursive): 
-`#View[<View[<adb logcat]] -CloseOn "*beginning of crash*"`
-
-***
-***
 # Wake directives
 
 Some directives come with wake (as separate executable file)
