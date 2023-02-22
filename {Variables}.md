@@ -46,11 +46,11 @@ You can set a variable in case it has never been assigned, using the colon `:`
 Active/Get Modules
 
 ###### Example: 
-`-{wk.module.github.wkToolchain.WebRT.active}= true`
+`-{wk.module.github[wkToolchain/WebRT].active}= true`
 
 ###### or by version
 
-`-{wk.module.github.wkToolchain.WebRT.version}= 4.4<#<8.5`
+`-{wk.module.github[wkToolchain/WebRT].version}= 4.4<#<8.5`
 
 > _Version always use left `<` and `#`_
 
@@ -60,7 +60,7 @@ Get the current wake build Plateform name
 > _Windows / Linux ..._
 
 ###### Example (get transparent multi-toolchain depending on platform): 
-`#Use {wk.module.github.wkToolchain.WebRT}`
+`#Use {wk.module.github[wkToolchain/WebRT]}`
 
 > get toolchain (`LibRT_Windows` / `LibRT_Linux`) transparently
 
