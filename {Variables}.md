@@ -60,7 +60,7 @@ Get the current wake build Plateform name
 > _Windows / Linux ..._
 
 ###### Example (get transparent multi-toolchain depending on platform): 
-`#Use wk.module.github[wkToolchain/LibRT_{wk.Platform}] `
+`#Use github[wkToolchain/LibRT_{wk.Platform}]= 4.4<#<8.5 `
 
 > get toolchain (`LibRT_Windows` / `LibRT_Linux`) transparently
 
