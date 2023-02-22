@@ -79,7 +79,7 @@ action list:
 * `CloseOn` Close Viewed app if string match on input line
 
 ###### Example: 
-`view[<adb logcat] -CloseOn "*beginning of crash*"`
+`adb logcat | view -CloseOn "*beginning of crash*"`
 
 ***
 
