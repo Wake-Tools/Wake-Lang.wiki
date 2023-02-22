@@ -32,14 +32,6 @@
 > Run any executable or script
 
 ***
-## Feedback [Retrieve the output]
-
-> Use `[` `]` for retrieving output of the sub-process ... or `[<`?
-
-###### Example: 
-`adb logcat --pid=[adb shell pidof -s {sPckName}]`
-
-***
 
 # Wake Script
 
