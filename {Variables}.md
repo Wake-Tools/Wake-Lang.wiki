@@ -46,11 +46,11 @@ You can set a variable in case it has never been assigned, using the colon `:`
 Active/Get Modules
 
 ###### Example: 
-`-{wk.module.github.wkToolchain.WebRT}= true`
+`-{wk.module.github.wkToolchain.WebRT.active}= true`
 
 ###### or by version
 
-`-{wk.module.github.wkToolchain.WebRT}= 4.4<#<8.5`
+`-{wk.module.github.wkToolchain.WebRT.version}= 4.4<#<8.5`
 
 > _Version always use left `<` and `#`_
 
