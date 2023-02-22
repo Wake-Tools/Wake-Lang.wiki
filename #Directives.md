@@ -8,15 +8,19 @@
 > If no directive specified, last used main directive is taken
 
 
-#### `#`File(.w)
+#### `#`Script(.w)
 > Run a subscript in the same memory session (expand all line in current script)
 
 ###### Example (run script.w): 
 `#script.w`
 > Note .w extension is optional
 
-#### `#`File(.wake)
+#### `#`Script(.wake)
 > Launch a script in is own memory session, so variables set within the script doesn't affect parent scripts (expand all line in current script)
+
+#### `#`Config(.json)
+> Load all nodes variables in current memory
+
 
 ###### Example (run build.wake with is own session variable): 
 `#build.wake -{mode}=debug`
