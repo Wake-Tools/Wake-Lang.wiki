@@ -25,14 +25,14 @@ cat file | grep filter | app
 
 ###### Duplicate stdout to 2 branch pipe
 ```
-app file -| console
+cat file -| console
          -| error_manager
 ```
 
 ###### Each level of sub-pipe take an extra `-`
 
 ```
-app file -| console
+cat file -| console
          -| filter --| action
                    --| error_manager
          -| GUI
