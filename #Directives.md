@@ -1,39 +1,25 @@
 ***
-> Directives are program invocations, they start with the hash symbol (`#`)
+> Directives are script invocations, they start with the hash symbol (`#`)
 ***
 
-## Main Directive:
-
-The main directive is always on the beginning of a command (using alias)
-
-#### `#`Alias Expending commands
+### `#`Alias Expending script
 > Directive lookup is by all active modules alias, if no alias found, it takes program executable from local files (based on working directoy)
-
 > If no directive specified, last used main directive is taken
 
-###### Example (invoking gcc): 
-`gcc -c main.c`
-
-###### Equivalent (gcc as default): 
-`gcc >`
-`-c main.c`
-
-###### Equivalent
-`gcc >` `# -c main.c`
-
-## Directives and file extension
 
 #### `#`File(.w)
-> Run a subscript in the same memory session
+> Run a subscript in the same memory session (expand all line in current script)
 
 ###### Example (run script.w): 
 `#script.w`
+> Note .w extension is optional
 
 #### `#`File(.wake)
-> Launch a script in is own memory session, so variables set within the script doesn't affect parent scripts
+> Launch a script in is own memory session, so variables set within the script doesn't affect parent scripts (expand all line in current script)
 
 ###### Example (run build.wake with is own session variable): 
 `#build.wake -{mode}=debug`
+> Note .wake extension is optional
 
 > (**.wake** set the current working directory to the file location)
 
@@ -63,7 +49,7 @@ The main directive is always on the beginning of a command (using alias)
 
 ***
 
-# Wake directives
+# Wake Script
 
 Some directives come with wake (as separate executable file)
 
