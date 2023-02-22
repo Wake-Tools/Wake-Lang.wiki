@@ -2,7 +2,8 @@
 > Directives are script invocations, they start with the hash symbol (`#`)
 ***
 
-### `#`Expending script
+### `#` mean a script may expend commands
+
 > Directive lookup is by all active modules alias, if no alias found, it takes program executable from local files (based on working directoy)
 > If no directive specified, last used main directive is taken
 
