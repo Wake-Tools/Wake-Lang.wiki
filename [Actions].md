@@ -4,7 +4,7 @@
 ***
 
 ## Feedback [Retrieve the output]
-***
+
 > Use `[` `]` for retrieving output of the sub-process ... or `[<`?
 
 ###### Example: 
@@ -13,6 +13,7 @@
 ***
 ***
 ## Files Dependency
+> Use `[` file `]` to make special action on the file
 
 ***
 ### Is it Already build?
