@@ -9,7 +9,7 @@ flowchart LR
     ADD2([addon])
     OUT[[merge]]
     APP[(module.tar)]
-    COMPRESS[(module.gzip)]
+    COMPRESS[(publish.gzip)]
 
 ADD1-. +.-> OUT
     MAIN--> OUT
