@@ -2,6 +2,16 @@
 > Actions representation is by bracket `[` `]`, to make sub-actions on command execution.
 ***
 
+***
+## Feedback [Retrieve the output]
+***
+> Use `[` `]` for retrieving output of the sub-process ... or `[<`?
+
+###### Example: 
+`adb logcat --pid=[adb shell pidof -s {sPckName}]`
+
+***
+
 ## Dependecy Essences
 
 ***
@@ -128,15 +138,6 @@ When a .wake file is launch, it create a new session with is start build time
 
 Then with this simple comparison of the time, it will give the correct list of files to link
 
-***
-## Feedback [Retrieve the output]
-***
-> Use `[` `]` for retrieving output of the sub-process ... or `[<`?
-
-###### Example: 
-`adb logcat --pid=[adb shell pidof -s {sPckName}]`
-
-***
 
 ***
 ### [Next section --> #Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Directives)
