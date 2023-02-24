@@ -13,7 +13,7 @@
 ***
 ***
 ## Files Dependency
-> Use `[` file `]` to make special action on the file list
+> Use `[` file `]` to make special action on file list
 
 ***
 ### Is it Already build?
