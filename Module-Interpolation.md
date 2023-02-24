@@ -12,7 +12,7 @@ flowchart LR
 
 ADD1-. +.-> OUT
     MAIN--> OUT
-    OUT-- build --> APP
+    OUT--> APP
 
 
 ADD2-. +.-> OUT
