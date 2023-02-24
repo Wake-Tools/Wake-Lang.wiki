@@ -38,5 +38,5 @@ COMPRESS-- extract -->APP
 APP -.-> FILE1
 APP -.-> FILE2
 APP -.-> FILE3
-APP -.-> FILE4
+
 ```
