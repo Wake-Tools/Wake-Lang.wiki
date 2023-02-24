@@ -87,5 +87,5 @@ wake[Warn|Error] -c file
 
 
 ***
-### [Next section --> {Variables}](https://github.com/Wake-Tools/Wake-Lang/wiki/{Variables})
+### [Next section --> [Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
 *** 
