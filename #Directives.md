@@ -30,7 +30,7 @@
 
 
 #### `#`Project(.bunnyhat)
-> Launch a self expandable project script, this mean with a single file, you can recreate a whole project
+> Launch a self expandable project script, this mean with a single file, you can recreate a whole project (with add-on)
 
 
 #### '#File(.exe/.bat/...)'
