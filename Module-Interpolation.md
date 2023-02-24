@@ -9,12 +9,12 @@ flowchart LR
     ADD2([addon])
     OUT[[merge]]
     APP[(repack.tar)]
-    COMPRESS[(compress.gzip)]
+    COMPRESS[(Module.gzip)]
 
 ADD1-. +.-> OUT
     MAIN--> OUT
     OUT--> APP
-    APP --> COMPRESS
+    APP --compress --> COMPRESS
 
 ADD2-. +.-> OUT
 ```
