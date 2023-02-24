@@ -48,6 +48,7 @@ This as many advantage:
 * Single file is easier to manipulate
 * Better performance on copy/move
 * Version interpolation
+* Safer
 
 ## Snapshot
 
