@@ -11,7 +11,7 @@
 `adb logcat --pid=[adb shell pidof -s {sPckName}]`
 
 ***
-
+***
 ## Dependecy Essences
 
 ***
