@@ -141,5 +141,5 @@ Then with this simple comparison of the time, it will give the correct list of f
 
 
 ***
-### [Next section --> #Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Directives)
+### [Next section --> {Variables}](https://github.com/Wake-Tools/Wake-Lang/wiki/{Variables})
 ***
