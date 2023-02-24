@@ -10,10 +10,10 @@ flowchart LR
     OUT[[Merge]]
     APP[(Package)]
 
-ADD1-- link--> OUT
+ADD1-. link.-> OUT
     MAIN-- build --> OUT
     OUT-- build --> APP
 
 
-ADD2-- link--> OUT
+ADD2-. link.-> OUT
 ```
