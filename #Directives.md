@@ -28,6 +28,11 @@
 #### `#`Config(.json)
 > Load all nodes variables in current memory
 
+
+#### `#`Project(.bunnyhat)
+> Launch a self expandable project script, this mean with a single file, you can recreate a whole project
+
+
 #### '#File(.exe/.bat/...)'
 > Run any executable or script
 
