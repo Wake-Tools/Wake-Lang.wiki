@@ -11,7 +11,7 @@ flowchart LR
     APP[(Package)]
 
 ADD1-. link.-> OUT
-    MAIN---> OUT
+    MAIN--> OUT
     OUT-- build --> APP
 
 
