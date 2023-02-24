@@ -8,7 +8,7 @@ flowchart LR
     ADD1[Package]
     ADD2([addon])
     OUT[[Merge]]
-    APP[(Package)]
+    APP[(Repack)]
 
 ADD1-. +.-> OUT
     MAIN--> OUT
