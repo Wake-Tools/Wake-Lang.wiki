@@ -29,7 +29,6 @@ flowchart LR
     FILE1([file1])
     FILE2([file2])
     FILE3([file3])
-    FILE4([file4])
     APP[(module.tar)]
     COMPRESS[(publish.gzip)]
 
