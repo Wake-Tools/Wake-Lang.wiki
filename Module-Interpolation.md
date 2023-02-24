@@ -26,9 +26,9 @@ Repacking is like ordering things like you want, or cleaning your room
 
 ```mermaid
 flowchart LR
-    FILE1([file1])
-    FILE2([file2])
-    FILE3([file3])
+    FILE1([virtual file])
+    FILE2([virtual file])
+    FILE3([virtual file])
     APP[(module.tar)]
     COMPRESS[(publish.gzip)]
 
