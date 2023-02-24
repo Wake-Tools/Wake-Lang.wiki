@@ -5,8 +5,8 @@ Abstract --> Concrete
 ```mermaid
 flowchart LR
     MAIN[Package]
-    ADD1[feature1]
-    ADD2[feature2] 
+    ADD1([feature])
+    ADD2([addon])
     OUT[[Merge]]
     APP[(Package)]
 
