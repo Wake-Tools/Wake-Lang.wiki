@@ -39,3 +39,16 @@ APP -.-> FILE2
 APP -.-> FILE3
 
 ```
+## Virtual environment
+
+Tar file my act as encapsulated environment 
+
+This as many advantage:
+* Doesn't pollute the whole OS
+* Single file is easier to manipulate
+* Better performance on copy/move
+* Version interpolation
+
+## Snapshot
+
+
