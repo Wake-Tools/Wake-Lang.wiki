@@ -63,7 +63,7 @@ Copy a file or all folder files to a destination
 Take action according to stdin (string is wildcard enabled)
 
 ###### Example: 
-`adb logcat | scan "*beginning of crash*"` -close
+`adb logcat | scan "*beginning of crash*" -close`
 
 ***
 
