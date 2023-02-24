@@ -1,7 +1,7 @@
-
+***
 > Actions representation is by bracket `[` `]`, to make sub-actions on command execution.
 ***
-
+***
 
 ## Feedback [Retrieve the output]
 ***
@@ -10,7 +10,7 @@
 ###### Example: 
 `adb logcat --pid=[adb shell pidof -s {sPckName}]`
 
-
+***
 ***
 ## Files Dependency
 
