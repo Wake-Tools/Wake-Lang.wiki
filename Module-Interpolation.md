@@ -48,7 +48,8 @@ This as many advantage:
 * Single file is easier to manipulate
 * Better performance on copy/move
 * Version interpolation
-* Safer
+* Safer, wake manage in/out
+* Run executable without extraction (on supported OS)
 
 ## Snapshot
 
