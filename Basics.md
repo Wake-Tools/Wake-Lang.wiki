@@ -26,7 +26,7 @@ Then we can do something like **"build `||` build `>` Link"**
 
 ###### Example _(C compilation)_:
 
- **gcc -c Src1.c -o Src1.o `||` gcc -c Src2.c -o Src2.o `>` gcc -o App.exe Src1.o Src2.o**
+ **gcc -c src1.c -o src1.o `||` gcc -c src2.c -o src2.o `>` gcc -o app.exe src1.o src2.o**
 
 ***
 ### Expanding Commands
