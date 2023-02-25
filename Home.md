@@ -3,7 +3,7 @@
 * Entity modal
 * Parallelizable
 * Self-Expandable
-* Modules Interpolation
+* Virtual Package
 * Directives Methods
 
 ***
