@@ -9,7 +9,7 @@ Language :
 
 * [Process Chain](https://github.com/Wake-Tools/Wake-Lang/wiki/Process-Chain)
 
-* [Module Interpolation](https://github.com/Wake-Tools/Wake-Lang/wiki/Module-Interpolation)
+* [Virtual Package](https://github.com/Wake-Tools/Wake-Lang/wiki/Virtual-Package)
 ***
 Design:
 * [Entity Modal](https://github.com/Wake-Tools/Wake-Lang/wiki/Entity-Modal)
