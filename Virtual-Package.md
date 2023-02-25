@@ -7,16 +7,13 @@ flowchart LR
     MAIN(package)
     ADD1(package)
     ADD2(package)
-    OUT[[merge]]
     APP[(module.tar)]
     COMPRESS[(publish.gzip)]
 
-ADD1-.-> OUT
-    MAIN-.-> OUT
-    OUT--> APP
+ADD1-.-> APP
+    MAIN-.-> APP
     APP --compress --> COMPRESS
-
-ADD2-.-> OUT
+ADD2-.-> APP
 ```
 
 Repacking is like ordering things like you want, or cleaning your room
