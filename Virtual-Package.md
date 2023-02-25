@@ -30,11 +30,11 @@ flowchart LR
     COMPRESS[(publish.gzip)]
 
 COMPRESS-- extract -->APP
-
+subgraph Virtual Environement
 APP -.-> FILE1
 APP -.-> FILE2
 APP -.-> FILE3
-
+end
 ```
 ## Virtual environment
 
