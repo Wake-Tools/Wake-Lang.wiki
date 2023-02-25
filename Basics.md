@@ -44,7 +44,7 @@ In addition, special identifier expanding multiple files
 
 ###### Expand to:
 
-**gcc -c Src1.c -o Src1.o `||` gcc -c Src2.c -o Src2.o**
+**gcc -c Src1.cpp -o Src1.o `||` gcc -c Src2.cpp -o Src2.o**
 
 ***
 ### Expanding files
