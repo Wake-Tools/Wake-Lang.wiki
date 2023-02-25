@@ -1,7 +1,5 @@
 ## Repacking
 
-Abstract --> Concrete 
-
 ```mermaid
 flowchart LR
     MAIN(package)
@@ -15,8 +13,6 @@ ADD1-.-> APP
     APP --compress --> COMPRESS
 ADD2-.-> APP
 ```
-
-Repacking is like ordering things like you want, or cleaning your room
 
 ## Usage
 
