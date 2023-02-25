@@ -4,15 +4,15 @@ Abstract --> Concrete
 
 ```mermaid
 flowchart LR
-    MAIN[[package]]
-    ADD1[package]
-    ADD2([addon])
+    MAIN(package)
+    ADD1(package)
+    ADD2(package)
     OUT[[merge]]
     APP[(module.tar)]
     COMPRESS[(publish.gzip)]
 
 ADD1-.-> OUT
-    MAIN--> OUT
+    MAIN-.-> OUT
     OUT--> APP
     APP --compress --> COMPRESS
 
