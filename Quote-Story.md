@@ -36,15 +36,15 @@ Luckily we have a series of special character in the ascii table that was forgot
 
 So wake take the problem in a different way
 
-In the ascii table first 31 char are used for control code, and they can be used for this purpose
+In the ascii table, first *31 chars* are used for control code, and they can be used for this purpose
 
-Here is one intersting code #1
+Here is one interesting code #1
 
 * SOH Start of Heading #1 - Caret notation ^A
 
-Intersting, you can add this code using a caret notation in most application, for example in _Notepad++_ by pressing `CTRL+MAJ+A` give the *SOH*
+Interestingly, you can add this code using a caret notation in most application, for example in _Notepad++_ by pressing `CTRL+MAJ+A` give the *SOH*
 
-Then SOH can be represente as a single 'dot' to represent a 'space' and not a delimiter
+Then SOH can be represent as a single 'dot' to represent a 'space' and not a delimiter
 
 See here:
 
