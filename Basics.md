@@ -73,5 +73,5 @@ In addition, special identifier expanding multiple files
 
 
 ***
-### [Next section --> | Pipelines |](https://github.com/Wake-Tools/Wake-Lang/wiki/|-Pipelines-|)
+### [Next section --> | Pipelines |](https://github.com/Wake-Tools/Wake-Lang/wiki/Pipelines)
 ***
