@@ -21,6 +21,7 @@ But maybe 99% of the time you never use space in your path, and someday someone 
 So for now the solution is to add quote everywhere for everything
   
 Here with variable, we don't take any chance:
+
 `python "{path}Script.py"`
 
 But this add an extra layer of complexity
