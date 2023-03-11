@@ -36,8 +36,18 @@ Luckily we have a series of special character in the ascii table that was forgot
 
 So wake take the problem in a different way
 
+In the ascii table first 31 char are used for control code, and they can be used for this purpose
 
+Here is one intersting code #1
 
+* SOH Start of Heading #1 - Caret notation ^A
 
+Intersting, you can add this code using a caret notation in most application, for example in Notepad++ by pressing CTRL+MAJ+A give the SOH
 
+Then SOH can be represente as a single 'dot' to represent a 'space' and not a delimiter
 
+See here:
+
+`python C:\MyFolder\Script.py`
+
+No quote, no nightmare. Simplicity is your friend
