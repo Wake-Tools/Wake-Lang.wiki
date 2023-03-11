@@ -42,7 +42,7 @@ Here is one intersting code #1
 
 * SOH Start of Heading #1 - Caret notation ^A
 
-Intersting, you can add this code using a caret notation in most application, for example in Notepad++ by pressing `CTRL+MAJ+A` give the SOH
+Intersting, you can add this code using a caret notation in most application, for example in _Notepad++_ by pressing `CTRL+MAJ+A` give the *SOH*
 
 Then SOH can be represente as a single 'dot' to represent a 'space' and not a delimiter
 
