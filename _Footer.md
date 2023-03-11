@@ -1,5 +1,5 @@
 ## [*Wake Language Specification*](https://github.com/Wake-Tools/Wake-Lang/wiki/)
-Language :
+Language
 * [|| Basics >](https://github.com/Wake-Tools/Wake-Lang/wiki/Basics)
 * [| Pipelines |](https://github.com/Wake-Tools/Wake-Lang/wiki/Pipelines)
 * [[Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
@@ -11,9 +11,9 @@ Language :
 
 * [Virtual Package](https://github.com/Wake-Tools/Wake-Lang/wiki/Virtual-Package)
 ***
-Design:
+Design
 * [Entity Modal](https://github.com/Wake-Tools/Wake-Lang/wiki/Entity-Modal)
 ***
-Game Changer:
+Game Changer
 * [Quote Story](https://github.com/Wake-Tools/Wake-Lang/wiki/Quote-Story)
 ***
