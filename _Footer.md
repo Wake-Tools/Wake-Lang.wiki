@@ -14,6 +14,6 @@ Language :
 Design:
 * [Entity Modal](https://github.com/Wake-Tools/Wake-Lang/wiki/Entity-Modal)
 ***
-Specificity:
+Game Changer:
 * [Quote Story](https://github.com/Wake-Tools/Wake-Lang/wiki/Quote-Story)
 ***
