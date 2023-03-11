@@ -1,0 +1,39 @@
+## Quote
+
+Usually quote are used to send argument with space, or path with space. 
+
+This can be result in a nightmare when you have not planned quote for every path of your build process
+
+What happen when you send a path containing a space to your app?
+
+`python C:\My Folder\Script.py`
+
+This is will likely fail to
+
+`python C:\My` with arg `Folder\Script.py`
+
+Solution is to add quote
+
+`python "C:\My Folder\Script.py"`
+
+But maybe 99% of the time you never use space in your path, and someday someone add a space and break all your build process
+So the solution is to add quote everywhere for everything
+  
+Here with variable, we don't take any chance:
+`python "{path}Script.py"`
+
+But this add an extra layer of complexity
+
+Instead, what about if we use a single char to represent spacing? 
+
+So we this principle we do not mix separator and spacing
+
+But which char can be used as space, without going to an escaping frenzy?
+
+Luckily we have a serie of special caracter in the ascii table that was forgotten and they can be used to extend our alphabet.
+
+So wake take the problem in a different way
+
+
+
+
