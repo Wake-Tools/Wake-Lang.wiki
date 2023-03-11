@@ -48,6 +48,6 @@ Then SOH can be represent as a single 'dot' to represent a 'space' and not a del
 
 See here:
 
-`python C:\MyFolder\Script.py`
+`python C:\My·Folder\Script.py`
 
 No quote, no nightmare. Simplicity is your friend
