@@ -42,7 +42,7 @@ Here is one interesting code #1
 
 * SOH Start of Heading [0x01] - Caret notation ^A
 
-Interestingly, you can add this code using a caret notation in most application, for example in _Notepad++_ by pressing `CTRL+MAJ+A` give the *SOH*
+Interestingly, you can add this code using a caret notation in most applications, for example in _Notepad++_ by pressing `CTRL+MAJ+A` give the *SOH*
 
 Then SOH can be represent as a single 'dot' to represent a 'space' and not a delimiter
 
