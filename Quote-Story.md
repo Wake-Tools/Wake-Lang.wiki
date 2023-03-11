@@ -28,7 +28,7 @@ But this add an extra layer of complexity
 
 Instead, what about if we use a single char to represent spacing? 
 
-So we this principle we do not mix separator and spacing
+So with this principle, we do not mix separator and spacing
 
 But which char can be used as space, without going to an escaping frenzy?
 
