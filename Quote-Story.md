@@ -40,7 +40,7 @@ In the ascii table, first *31 chars* are used for control code, and they can be 
 
 Here is one interesting code #1
 
-* SOH Start of Heading #1 - Caret notation ^A
+* SOH Start of Heading [0x01] - Caret notation ^A
 
 Interestingly, you can add this code using a caret notation in most application, for example in _Notepad++_ by pressing `CTRL+MAJ+A` give the *SOH*
 
