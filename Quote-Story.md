@@ -16,8 +16,9 @@ Solution is to add quote
 
 `python "C:\My Folder\Script.py"`
 
-But maybe 99% of the time you never use space in your path, and someday someone add a space and break all your build process
-So the solution is to add quote everywhere for everything
+But maybe 99% of the time you never use space in your path, and someday someone add a space and break all your build process :(
+
+So for now the solution is to add quote everywhere for everything
   
 Here with variable, we don't take any chance:
 `python "{path}Script.py"`
@@ -30,9 +31,11 @@ So we this principle we do not mix separator and spacing
 
 But which char can be used as space, without going to an escaping frenzy?
 
-Luckily we have a serie of special caracter in the ascii table that was forgotten and they can be used to extend our alphabet.
+Luckily we have a series of special character in the ascii table that was forgotten and they can be used to extend our alphabet.
 
 So wake take the problem in a different way
+
+
 
 
 
