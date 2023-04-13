@@ -12,7 +12,7 @@
 ###### or
 ```
 :#adb>
-: logcat --pid=[: shell pidof -s {sPckName}]
+:logcat --pid=[:shell pidof -s {sPckName}]
 ```
 ***
 ***
