@@ -11,7 +11,7 @@
 `adb logcat --pid=[adb shell pidof -s {sPckName}]`
 ###### or
 ```
-{:}=#adb>
+{:}=adb>
 :logcat --pid=[:shell pidof -s {sPckName}]
 ```
 ***
