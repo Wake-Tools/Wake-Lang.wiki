@@ -9,7 +9,9 @@
 
 ###### Example: 
 `adb logcat --pid=[adb shell pidof -s {sPckName}]`
-
+###### or
+:#adb>
+`: logcat --pid=[: shell pidof -s {sPckName}]`
 ***
 ***
 ## Files Dependency
