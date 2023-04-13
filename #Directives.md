@@ -68,7 +68,7 @@ Take action according to stdin (string is wildcard enabled)
 ***
 
 ***
-> Shortcut ref (`:#`)
+> Shortcut ref (`{:}`)
 ***
 ```
 {compiler:}=gcc
