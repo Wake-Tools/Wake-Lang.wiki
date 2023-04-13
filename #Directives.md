@@ -68,3 +68,23 @@ Take action according to stdin (string is wildcard enabled)
 ***
 
 ***
+> Shortcut ref (`:#`)
+***
+```
+compiler:#gcc
+>
+;Compile prj
+compiler: -c {pSrc} -o {pObj}
+```
+or unnamed ref
+```
+:#gcc
+>
+;Compile prj
+: -c {pSrc} -o {pObj}
+```
+
+
+
+
+
