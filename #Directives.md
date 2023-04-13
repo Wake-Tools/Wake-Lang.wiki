@@ -71,13 +71,13 @@ Take action according to stdin (string is wildcard enabled)
 > Shortcut ref (`:#`)
 ***
 ```
-compiler:#gcc
+{compiler:}=gcc
 >
 compiler: -c {pSrc} -o {pObj}
 ```
 or unnamed ref
 ```
-:#gcc
+{:}=gcc
 >
 : -c {pSrc} -o {pObj}
 ```
