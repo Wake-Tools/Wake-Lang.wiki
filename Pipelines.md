@@ -1,6 +1,6 @@
 Wake can make Pipes and Filters (unix style)
 
-## Pipe `|`
+## Pipe `<`
 
 > command1 `|` command2 `|` command3
 
@@ -18,10 +18,10 @@ FILTER-- pipe --> ACTION
 ###### Example filter file content, before sending output to console:
 
 ```
-cat file | filter | console
+cat file < filter < console
 ```
 
-## T pipe `-|`
+## T pipe `-<`
 
 
 ```mermaid
@@ -39,18 +39,19 @@ FORK-- pipe --> ACTION2
 
 ###### Duplicate stdout to 2 branch pipe
 ```
-cat file -| console
-         -| error_manager
+cat file -< console
+         -< error_manager
 ```
 
 ###### Each level of sub-pipe take an extra `-`
 
 ```
-cat file -| console
-         -| filter --| action
-                   --| error_manager
-         -| GUI
+cat file -< console
+         -< filter --< action
+                   --< error_manager
+         -< GUI
 ```
+
 
 ## Tag
 
