@@ -1,8 +1,8 @@
-Wake can make Pipes and Filters
+Wake can make Input Pipes and Filters
 
 ## Pipe `<`
 
-> command1 `|` command2 `|` command3
+> command1 `<` command2 `<` command3
 
 This usually connect stdout to stdin, so we create a pipeline
 
