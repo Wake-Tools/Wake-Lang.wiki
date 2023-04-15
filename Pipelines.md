@@ -1,4 +1,4 @@
-Wake can make Pipes and Filters (unix style)
+Wake can make Pipes and Filters
 
 ## Pipe `<`
 
