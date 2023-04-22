@@ -21,7 +21,7 @@ FILTER-- pipe --> ACTION
 cat file < filter < console
 ```
 
-## T pipe `-<`
+## Fork pipe `-<`
 
 
 ```mermaid
