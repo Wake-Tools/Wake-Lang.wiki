@@ -15,25 +15,20 @@
 `#script.w`
 > Note .w extension is optional
 
-#### `#`Script(.wake)
+#### Script(.wake)
 > Launch a script in is own memory session, so variables set within the script doesn't affect parent scripts (expand all line in current script)
 
 > (**.wake** set the current working directory to the file location)
 
 ###### Example (run build.wake with is own session variable): 
-`#build.wake -{mode}=debug`
-> Note .wake extension is optional
+`build.wake -{mode}=debug`
 
 
 #### `#`Config(.json)
 > Load all nodes variables in current memory
 
 
-#### `#`Project(.bunnyhat)
-> Launch a self expandable project script, this mean with a single file, you can recreate a whole project (with add-on)
-
-
-#### '#File(.exe/.bat/...)'
+#### 'File(.exe/.bat/...)'
 > Run any executable or script
 
 ***
