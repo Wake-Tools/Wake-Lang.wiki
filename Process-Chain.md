@@ -6,6 +6,6 @@ flowchart LR
     GDB[gdb]
     APP[app]
 
-    WAKE-- #gdb app --> GDB
+    WAKE-- gdb app --> GDB
     GDB-- run --> APP
 ```
