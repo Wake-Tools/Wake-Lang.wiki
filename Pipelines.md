@@ -19,6 +19,8 @@ FILTER-- pipe --> ACTION
 
 ```
 cat file < filter < console
+
+console < filter < cat file
 ```
 
 ## Fork pipe `-<`
