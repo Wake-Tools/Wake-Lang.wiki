@@ -83,6 +83,7 @@ Add parenthesis to perform sequential things in parallel
 
  **gcc -c Src1.cpp -o Src1.o `|` `(`copy rc/config.h cfg.h  `>` gcc -c Src2.cpp -o Src2.o`)` `>` gcc -o App.exe Src1.o Src2.o**
 
+***
 
 Add parenthesis to send args as method (special char will not be parsed, like > | @ & ~ $)
 
