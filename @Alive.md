@@ -1,4 +1,4 @@
-Launch a script environment
+Launch an alive environment
 
 First element in execution line is always a new separate instance
 
