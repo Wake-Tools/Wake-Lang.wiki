@@ -4,7 +4,7 @@ Language
 * [| Pipelines |](https://github.com/Wake-Tools/Wake-Lang/wiki/Pipelines)
 * [[Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
 * [{Variables}](https://github.com/Wake-Tools/Wake-Lang/wiki/{Variables})
-* [#Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Directives)
+* [#Include](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Include)
 ***
 
 * [Process Chain](https://github.com/Wake-Tools/Wake-Lang/wiki/Process-Chain)
