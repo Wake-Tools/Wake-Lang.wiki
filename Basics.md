@@ -85,7 +85,7 @@ Add parenthesis to perform sequential things in parallel
 
 ***
 
-Add parenthesis to send args as method, high level special char will not be parsed: > | 
+Add parenthesis to send args as method, high level special char will not be parsed: > | -<
 
 ###### Example _(C++ compilation)_:
 
