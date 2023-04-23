@@ -1,5 +1,5 @@
 ***
-> Directives are script invocations, they start with the hash symbol (`#`)
+> Paste are script embedding, they start with the hash symbol (`#`)
 ***
 
 ### `#` mean that a script or process may expend commands
