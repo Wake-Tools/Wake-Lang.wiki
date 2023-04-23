@@ -93,7 +93,7 @@ Add parenthesis to send args as method, high level special char will not be pars
 
 ***
 
-Add ' followed by parenthesis to not parse variables, special char will not be parsed: > | @ & ~ $
+Add ' followed by parenthesis to not parse variables, special char will not be parsed: > | @ & ~ $ {}
 
 ###### Example _(C++ compilation)_:
 
