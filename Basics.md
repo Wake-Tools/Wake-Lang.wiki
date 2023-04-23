@@ -76,7 +76,7 @@ Add parenthesis to perform sequential thing in parallel
 
 ###### Example _(C++ compilation)_:
 
- **gcc -c Src1.cpp -o Src1.o `|` (copy rc/config.h cfg.h  > gcc -c Src2.cpp -o Src2.o) `>` gcc -o App.exe Src1.o Src2.o**
+ **gcc -c Src1.cpp -o Src1.o `|` `(`copy rc/config.h cfg.h  `>` gcc -c Src2.cpp -o Src2.o`)` `>` gcc -o App.exe Src1.o Src2.o**
 
 
 ***
