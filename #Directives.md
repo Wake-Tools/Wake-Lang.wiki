@@ -1,5 +1,5 @@
 ***
-> Paste are script embedding, they start with the hash symbol (`#`)
+> #Include, are script embedding, they start with the hash symbol (`#`)
 ***
 
 ### `#` mean that a script or process may expend commands
