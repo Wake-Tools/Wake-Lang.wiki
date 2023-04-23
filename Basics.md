@@ -73,11 +73,31 @@ In addition, special identifier expanding multiple files
 
 ***
 
+***
+### Notes
+***
+
 Add parenthesis to perform sequential things in parallel
 
 ###### Example _(C++ compilation)_:
 
  **gcc -c Src1.cpp -o Src1.o `|` `(`copy rc/config.h cfg.h  `>` gcc -c Src2.cpp -o Src2.o`)` `>` gcc -o App.exe Src1.o Src2.o**
+
+
+Add parenthesis to send args as method (special char will not be parsed, like > | @ & ~ $)
+
+###### Example _(C++ compilation)_:
+
+ **gcc(-c Src1.cpp -o Src1.o > file) `>` gcc(-o App.exe Src1.o Src2.o)**
+
+
+Add ' followed by parenthesis to not parse variables (special char will not be parsed, like > | @ & ~ $)
+
+###### Example _(C++ compilation)_:
+
+ **gcc'(-c Src1.cpp -o Src1.o > file) `>` gcc'(-o App.exe Src1.o Src2.o > file)**
+
+
 
 
 ***
