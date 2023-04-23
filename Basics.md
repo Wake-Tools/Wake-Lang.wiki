@@ -90,6 +90,7 @@ Add parenthesis to send args as method (special char will not be parsed, like > 
 
  **gcc(-c Src1.cpp -o Src1.o > file) `>` gcc(-o App.exe Src1.o Src2.o)**
 
+***
 
 Add ' followed by parenthesis to not parse variables (special char will not be parsed, like > | @ & ~ $)
 
