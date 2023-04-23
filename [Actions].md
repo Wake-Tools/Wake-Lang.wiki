@@ -5,14 +5,14 @@
 
 ## Feedback 
 
-> Use `[` `]` to [Retrieve the Output] of the sub-process   //!wip: or `[<` 
+> Use `#[` `]` to [Retrieve the Output] of the sub-process
 
 ###### Example: 
-`adb logcat --pid=[adb shell pidof -s {sPckName}]`
+`adb logcat --pid=#[adb shell pidof -s {sPckName}]`
 ###### or
 ```
 {:}=adb>
-:logcat --pid=[:shell pidof -s {sPckName}]
+:logcat --pid=#[:shell pidof -s {sPckName}]
 ```
 ***
 ***
