@@ -15,6 +15,11 @@
 `#script.w`
 > Note .w extension is optional
 
+
+#### `#`Config(.json)
+> Load all nodes variables in current memory
+
+
 #### Script(.wake)
 > Launch a script in is own memory session, so variables set within the script doesn't affect parent scripts (expand all line in current script)
 
@@ -22,10 +27,6 @@
 
 ###### Example (run build.wake with is own session variable): 
 `build.wake -{mode}=debug`
-
-
-#### `#`Config(.json)
-> Load all nodes variables in current memory
 
 
 #### 'File(.exe/.bat/...)'
