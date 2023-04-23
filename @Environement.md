@@ -6,17 +6,17 @@ First element in execution line is always a new separate instance
 
 ###### Example (run build.wake with is own session variable): 
 ```
-gdb app1
+gdb param1
 |
-gdb app2
+gdb param2
 ```
-> 2 instance of gdb will run simultaneously (run app1 + app2)
+> 2 instance of gdb will run simultaneously
 
 ###### Example (run @build.wake with is own **unique* session variable): 
 ```
-@gdb app1
+@gdb param1
 |
-@gdb app2
+@gdb param2
 ```
-> only one instance gdb will run (app1)
-> the second instance will be notified through stdin
+> only one instance gdb will run
+> the second instance will be notified with param2 through stdin
