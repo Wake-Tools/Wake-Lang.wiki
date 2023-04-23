@@ -79,5 +79,5 @@ Get/Set the Current working directory
 ***
 
 ***
-### [Next section --> #Directives](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Directives)
+### [Next section --> #Include](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Include)
 ***
