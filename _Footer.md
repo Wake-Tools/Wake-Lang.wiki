@@ -5,7 +5,7 @@ Language
 * [[Actions]](https://github.com/Wake-Tools/Wake-Lang/wiki/[Actions])
 * [{Variables}](https://github.com/Wake-Tools/Wake-Lang/wiki/{Variables})
 * [#Include](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Include)
-* [@Environement](https://github.com/Wake-Tools/Wake-Lang/wiki/@Environement)
+* [@Alive](https://github.com/Wake-Tools/Wake-Lang/wiki/@Alive)
 ***
 
 * [Process Chain](https://github.com/Wake-Tools/Wake-Lang/wiki/Process-Chain)
