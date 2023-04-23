@@ -71,8 +71,9 @@ In addition, special identifier expanding multiple files
 
  **gcc -c src/& -o obj/~.o `>` gcc -o App.exe obj/$**
 
+***
 
-Add parenthesis to perform sequential thing in parallel
+Add parenthesis to perform sequential things in parallel
 
 ###### Example _(C++ compilation)_:
 
