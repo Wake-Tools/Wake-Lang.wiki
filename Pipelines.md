@@ -45,12 +45,12 @@ cat file -< console
          -< error_manager
 ```
 
-###### For sub-fork-pipe, use `(` ')'
+###### To fork sub-pipe, use `(` ')'
 
 ```
 cat file -< console
          -<(filter -< action
-                   -< error_manager )
+                   -< error_manager)
          -< GUI
 ```
 
