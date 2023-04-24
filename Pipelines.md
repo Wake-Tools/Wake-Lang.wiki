@@ -45,7 +45,7 @@ cat file -< console
          -< error_manager
 ```
 
-###### To fork sub-pipe, use `(` ')'
+###### To fork sub-pipe, use `(` `)`
 
 ```
 cat file -< console
