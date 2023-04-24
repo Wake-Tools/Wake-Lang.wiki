@@ -50,8 +50,7 @@ cat file -< console
 ```
 cat file -< console
          -<(filter -< action
-                   -< error_manager
-           )
+                   -< error_manager )
          -< GUI
 ```
 
