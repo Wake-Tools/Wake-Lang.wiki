@@ -45,12 +45,13 @@ cat file -< console
          -< error_manager
 ```
 
-###### Each level of sub-pipe take an extra `-`
+###### For sub-fork-pipe, use `(` ')'
 
 ```
 cat file -< console
-         -< filter --< action
-                   --< error_manager
+         -<(filter -< action
+                   -< error_manager
+           )
          -< GUI
 ```
 
