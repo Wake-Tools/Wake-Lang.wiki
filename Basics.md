@@ -34,12 +34,12 @@ Then we can do something like **"build `|` build `>` Link"**
 ### Entity Commands
 ***
 
-Add `&`: To execute an entity from a json memory file. JSON wil be loaded to wake, and then execute the process related.
+Add `*`: To execute an entity from a json memory file. JSON wil be loaded to wake, and then execute the process related.
 Note only one process can be associate to a memory.
 
 ###### Example load a **unique** entity:
 
- **`&`graph1.entity -f exp**
+ **`*`graph1.entity -f exp**
 
 ***
 ### Expanding Commands
