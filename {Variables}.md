@@ -79,5 +79,19 @@ Get/Set the Current working directory
 ***
 
 ***
+### Entity Commands
+***
+
+Add `+`: To add or execute json memory file. JSON wil be loaded to wake, and then execute the process related.
+Note only one process can be associate to a memory.
+
+To create an Entity, required nodes are
+
+```
+"wake.process":"path"
+"wake.environment":"path"
+```
+
+***
 ### [Next section --> #Include](https://github.com/Wake-Tools/Wake-Lang/wiki/%23Include)
 ***
