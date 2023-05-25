@@ -37,6 +37,13 @@ Then we can do something like **"build `|` build `>` Link"**
 Add `+`: To execute an entity from a json memory file. JSON wil be loaded to wake, and then execute the process related.
 Note only one process can be associate to a memory.
 
+required nodes are
+
+```
+"wake.process":"path"
+"wake.environment":"path"
+```
+
 ###### Example load a **unique** entity:
 
  **`+`graph1.entity -f exp**
