@@ -39,7 +39,7 @@ Note only one process can be associate to a memory.
 
 ###### Example load a **unique** entity:
 
- **&graph1.entity -f exp**
+ **`&`graph1.entity -f exp**
 
 ***
 ### Expanding Commands
