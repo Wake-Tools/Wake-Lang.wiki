@@ -29,21 +29,6 @@ Then we can do something like **"build `|` build `>` Link"**
  **gcc -c Src1.cpp -o Src1.o `|` gcc -c Src2.cpp -o Src2.o `>` gcc -o App.exe Src1.o Src2.o**
 
 
-
-***
-### Entity Commands
-***
-
-Add `+`: To execute an entity from a json memory file. JSON wil be loaded to wake, and then execute the process related.
-Note only one process can be associate to a memory.
-
-required nodes are
-
-```
-"wake.process":"path"
-"wake.environment":"path"
-```
-
 ###### Example load a **unique** entity:
 
  **`+`graph1.entity -f exp**
