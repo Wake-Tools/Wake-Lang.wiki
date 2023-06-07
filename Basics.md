@@ -20,7 +20,7 @@ OUT2 -- link--> APP
 
 `|` : Allows you to send commands simultaneously _(in parallel)_
 
-`>`: To make sequences, when it's necessary to wait for completion
+`>` : To make sequences, when it's necessary to wait for completion
 
 Then we can do something like **"build `|` build `>` Link"**
 
@@ -28,6 +28,9 @@ Then we can do something like **"build `|` build `>` Link"**
 
  **gcc -c Src1.cpp -o Src1.o `|` gcc -c Src2.cpp -o Src2.o `>` gcc -o App.exe Src1.o Src2.o**
 
+***
+
+`+` : Allow to include subscript in the execution process
 
 ###### Example load a **unique** entity:
 
